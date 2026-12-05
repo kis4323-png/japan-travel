@@ -1556,15 +1556,28 @@ function openSayHelp(text, reason){
       <li><b>크롬·삼성인터넷에서 열기</b> — 카카오톡 안이 아니라 브라우저나 홈 화면 아이콘으로 열면 대부분 바로 돼요.</li>
       <li><b>일본어 음성 설치 (갤럭시)</b> — 설정 검색창에 "TTS" 입력 → 텍스트 음성 변환 → 기본 엔진 옆 ⚙ → 음성 데이터 설치 → <b>일본어</b> 받기</li>
       <li><b>아이폰</b> — 설정 → 손쉬운 사용 → 읽기 및 말하기 → 음성 → <b>일본어</b> 음성 받기</li>
+      <li><b>여자 목소리로 바꾸기</b> — 아이폰은 일본어 음성에서 <b>Kyoko</b> 또는 <b>O-ren</b>(향상된 음성)을 받아 선택. 갤럭시는 Google 음성 엔진의 일본어 음성 목록에서 여성 음성을 골라 주세요. 이 앱은 여자 목소리가 있으면 자동으로 골라요.</li>
       <li><b>무음 모드 확인</b> — 휴대폰 소리(미디어 볼륨)가 켜져 있는지 확인해 주세요.</li>
     </ol>`);
+}
+/* 일본어 여성 음성 우선 고르기 — 기기마다 들어 있는 음성 이름이 달라서 이름으로 점수를 매겨요 */
+const JA_FEMALE = /kyoko|o-ren|oren|nanami|ayumi|haruka|mizuki|sayaka|aoi|mayu|shiori|female|女性|女|ja-jp-x-htm|ja-jp-x-jab|google 日本語/i;
+const JA_MALE = /otoya|hattori|ichiro|keita|daichi|naoki|(^|[^a-z])male|男性|男|ja-jp-x-jac|ja-jp-x-jad/i;
+function pickJaVoice(voices){
+  const ja = voices.filter(v => /^ja/i.test(v.lang || ""));
+  if (!ja.length) return null;
+  const score = v => (JA_FEMALE.test(v.name) || JA_FEMALE.test(v.voiceURI || "") ? 10 : 0)
+                   - (JA_MALE.test(v.name) || JA_MALE.test(v.voiceURI || "") ? 10 : 0)
+                   + (/enhanced|premium|neural|natural|online|network/i.test(v.name + " " + (v.voiceURI || "")) ? 3 : 0)
+                   + (v.localService ? 1 : 0);
+  return ja.slice().sort((a, b) => score(b) - score(a))[0];
 }
 function say(text){
   if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") { openSayHelp(text, "none"); return; }
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = "ja-JP"; u.rate = 0.9;
+  u.lang = "ja-JP"; u.rate = 1.02; u.pitch = 1.25; /* 밝고 활기찬 톤 */
   const voices = speechSynthesis.getVoices();
-  const v = voices.find(v => /ja[-_]JP/i.test(v.lang)) || voices.find(v => /^ja/i.test(v.lang));
+  const v = pickJaVoice(voices);
   if (v) u.voice = v;
   /* 실제 오류일 때만 안내 (연속으로 누를 때 생기는 '중단'은 무시) */
   u.onerror = e => { if (!/interrupted|canceled/.test(e && e.error || "")) toast("🔇 소리가 안 나면 회화 탭의 '소리가 안 나요?'를 눌러 주세요"); };
@@ -1573,7 +1586,7 @@ function say(text){
   else go();
   toast("🔊 " + text);
 }
-if ("speechSynthesis" in window) speechSynthesis.getVoices();
+if ("speechSynthesis" in window) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices(); }
 
 function copy(text, quietMsg){
   const done = () => toast(quietMsg || `복사했어요: ${text}`);
