@@ -1,0 +1,52 @@
+{
+ "osaka": {
+  "artist": "Martin Falbisoner",
+  "license": "CC BY-SA 4.0",
+  "file": "Dotonbori, Osaka, at night, November 2016.jpg"
+ },
+ "tokyo": {
+  "artist": "Kakidai",
+  "license": "CC BY-SA 4.0",
+  "file": "Tokyo Tower at night 7.JPG"
+ },
+ "fukuoka": {
+  "artist": "STA3816",
+  "license": "CC BY-SA 3.0",
+  "file": "Nakasu01.jpg"
+ },
+ "sapporo": {
+  "artist": "ノボホショコロトソ",
+  "license": "CC BY 4.0",
+  "file": "Sapporo TV Tower and Odori Park 01.jpg"
+ },
+ "okinawa": {
+  "artist": "MaedaAkihiko",
+  "license": "CC0",
+  "file": "Kouri-Beach.jpg"
+ },
+ "kyoto": {
+  "artist": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "file": "Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg"
+ },
+ "nagoya": {
+  "artist": "Base64",
+  "license": "CC BY-SA 3.0",
+  "file": "Nagoya Castle(Larger).jpg"
+ },
+ "miyakojima": {
+  "artist": "663highland",
+  "license": "CC BY 2.5",
+  "file": "Yonahamaehama Miyakojima Okinawa Japan02bs3s4592.jpg"
+ },
+ "takamatsu": {
+  "artist": "KimonBerlin",
+  "license": "CC BY-SA 2.0",
+  "file": "Ritsurin Garden, Takamatsu 3-27 (26501902471).jpg"
+ },
+ "yonago": {
+  "artist": "Suicasmo",
+  "license": "CC BY-SA 4.0",
+  "file": "Tottori Sand Dunes 20170128-8.jpg"
+ }
+}

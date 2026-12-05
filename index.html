@@ -1,0 +1,1694 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="일본여행">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>:root{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
+</head>
+<body>
+<title>일본 여행 가이드</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#f4efe4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Sans+JP:wght@500;700;900&family=Shippori+Mincho:wght@600;800&family=JetBrains+Mono:wght@500;700;800&display=swap">
+<style>
+/* Layout: 일본 여행 저널 — 와시 종이 바탕에 세이가이하 물결 무늬, 주홍(朱) 포인트와 쪽빛(藍) 보조색, 사진 히어로 위 세로쓰기 지명 */
+:root{
+  --bg:#f4efe4; --surface:#fffcf5; --surface-2:#efe8da; --ink:#1f1c18; --muted:#6b6358; --line:#e3d9c6;
+  --red:#c8323c; --red-ink:#ffffff; --red-soft:#f7e0dc; --jade:#2e4a6b; --jade-soft:#dfe6ef;
+  --gold:#8a6a1c; --gold-soft:#f2e8cf; --didi:#c8323c; --ali:#1f9d55; --shadow:0 1px 2px rgba(40,30,20,.05),0 10px 26px rgba(40,30,20,.07);
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%231f1c18' stroke-opacity='.055'%3E%3Cpath d='M0 24a24 24 0 0 1 48 0M7 24a17 17 0 0 1 34 0M14 24a10 10 0 0 1 20 0M-24 12a24 24 0 0 1 48 0M-17 12a17 17 0 0 1 34 0M-10 12a10 10 0 0 1 20 0M24 12a24 24 0 0 1 48 0M31 12a17 17 0 0 1 34 0M38 12a10 10 0 0 1 20 0'/%3E%3C/g%3E%3C/svg%3E");
+  --f-body:"Noto Sans KR",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --f-display:"Gowun Batang","Shippori Mincho","Nanum Myeongjo",serif;
+  --f-cn:"Noto Sans JP","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;
+  --f-mincho:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#13151a; --surface:#1b1e24; --surface-2:#252932; --ink:#efe9de; --muted:#a59d90; --line:#333843;
+  --red:#ec6a5e; --red-ink:#ffffff; --red-soft:#3c2020; --jade:#8fb0d8; --jade-soft:#1d2a3b;
+  --gold:#e0b860; --gold-soft:#33290f; --didi:#ec6a5e; --ali:#3cc47a; --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 26px rgba(0,0,0,.3);
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.05'%3E%3Cpath d='M0 24a24 24 0 0 1 48 0M7 24a17 17 0 0 1 34 0M14 24a10 10 0 0 1 20 0M-24 12a24 24 0 0 1 48 0M-17 12a17 17 0 0 1 34 0M-10 12a10 10 0 0 1 20 0M24 12a24 24 0 0 1 48 0M31 12a17 17 0 0 1 34 0M38 12a10 10 0 0 1 20 0'/%3E%3C/g%3E%3C/svg%3E"); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#13151a; --surface:#1b1e24; --surface-2:#252932; --ink:#efe9de; --muted:#a59d90; --line:#333843;
+  --red:#ec6a5e; --red-ink:#ffffff; --red-soft:#3c2020; --jade:#8fb0d8; --jade-soft:#1d2a3b;
+  --gold:#e0b860; --gold-soft:#33290f; --didi:#ec6a5e; --ali:#3cc47a; --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 26px rgba(0,0,0,.3);
+  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.05'%3E%3Cpath d='M0 24a24 24 0 0 1 48 0M7 24a17 17 0 0 1 34 0M14 24a10 10 0 0 1 20 0M-24 12a24 24 0 0 1 48 0M-17 12a17 17 0 0 1 34 0M-10 12a10 10 0 0 1 20 0M24 12a24 24 0 0 1 48 0M31 12a17 17 0 0 1 34 0M38 12a10 10 0 0 1 20 0'/%3E%3C/g%3E%3C/svg%3E"); color-scheme:dark}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg) var(--pattern);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.5;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+button,input,a{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0}
+a{text-decoration:none}
+:focus-visible{outline:2px solid var(--jade);outline-offset:2px}
+.cn{font-family:var(--f-cn)}
+.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+h1,h2,h3,h4{margin:0;text-wrap:balance}
+p{margin:0}
+
+.app{max-width:480px;margin:0 auto;min-height:100vh;position:relative;padding-bottom:96px}
+
+/* Header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--bg)}
+.top-in{background:var(--bg) var(--pattern);color:var(--ink);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding-block:12px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.seal{flex:none;width:34px;height:34px;border-radius:8px;background:var(--red);color:#fff;display:grid;place-items:center;
+  font-family:var(--f-mincho);font-weight:800;font-size:19px;line-height:1;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.brand h1{font-family:var(--f-display);font-size:17px;font-weight:700;letter-spacing:-.01em;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand p{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top-act{display:flex;gap:6px;flex:none}
+.pill{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:7px 12px;font-size:12px;font-weight:700;white-space:nowrap}
+.pill.on-red{background:var(--ink);color:var(--bg)}
+.pill.on-red.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+body.is-home .cities{display:none}
+
+/* Photo hero */
+.hero{position:relative;margin:-14px calc(-1 * max(16px,env(safe-area-inset-right,0px))) 0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));
+  height:clamp(360px,62vh,540px);overflow:hidden;color:#fff;background:#3a3a3a}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,0) 32%,rgba(0,0,0,.18) 55%,rgba(0,0,0,.72) 100%)}
+.hero-in{position:absolute;z-index:1;inset:auto 0 0 0;padding:0 max(20px,env(safe-area-inset-right,0px)) 26px max(20px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:10px}
+.hero-top{position:absolute;z-index:1;top:16px;left:max(20px,env(safe-area-inset-left,0px));right:max(20px,env(safe-area-inset-right,0px));display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;letter-spacing:.12em}
+.hero-top span{background:rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:5px 10px;border-radius:999px}
+.hero h2{font-family:var(--f-display);font-weight:700;font-size:clamp(44px,13vw,64px);line-height:1;letter-spacing:-.02em;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero .hcn{font-family:var(--f-cn);font-size:15px;font-weight:500;opacity:.9;letter-spacing:.06em}
+.hero p.slogan{font-family:var(--f-display);font-size:17px;line-height:1.45;max-width:30ch;opacity:.95}
+.hero-cta{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.hero-cta .btn{padding:11px 16px;font-size:13px;border-radius:999px}
+.btn.glass{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.35);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.credit{position:absolute;z-index:1;right:10px;bottom:6px;font-size:9px;color:rgba(255,255,255,.7)}
+.credit:hover{color:#fff}
+
+/* Photo city cards */
+.citycards{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:6px 16px 6px;scroll-snap-type:x mandatory;scroll-padding:0 16px}
+.citycards::-webkit-scrollbar{display:none}
+.ccard{flex:none;width:118px;scroll-snap-align:start;text-align:left;display:flex;flex-direction:column;gap:6px}
+.ccard .ph{position:relative;width:118px;height:150px;border-radius:18px;overflow:hidden;background:var(--surface-2);box-shadow:var(--shadow)}
+.ccard .ph img{width:100%;height:100%;object-fit:cover}
+.ccard .ph i{position:absolute;left:8px;top:8px;font-style:normal;font-family:var(--f-mono);font-size:10px;font-weight:800;color:#fff;background:rgba(0,0,0,.35);padding:2px 6px;border-radius:6px}
+.ccard b{font-size:14px;padding-left:2px}
+.ccard small{font-size:11px;color:var(--muted);padding-left:2px;margin-top:-6px}
+.ccard.on .ph{outline:3px solid var(--red);outline-offset:2px}
+.cc-ctl{display:flex;gap:6px;align-items:center}
+.arrow{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:20px;line-height:1;display:grid;place-items:center;padding-bottom:2px}
+.arrow:hover{border-color:var(--ink)}
+.arrow:active{transform:scale(.94)}
+.citycards.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:14px 10px;overflow:visible;margin:0;padding:6px 0;scroll-snap-type:none}
+.citycards.grid .ccard{width:auto}
+.citycards.grid .ccard .ph{width:100%;height:auto;aspect-ratio:4/5;max-width:100%}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px}
+.sec-head h3{font-family:var(--f-display);font-size:20px;font-weight:700}
+.sec-head span{font-size:12px;color:var(--muted)}
+
+/* Compact photo banner on other tabs */
+.banner-ph{position:relative;margin:-14px calc(-1 * max(16px,env(safe-area-inset-right,0px))) 0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));height:150px;overflow:hidden;color:#fff;background:#3a3a3a}
+.banner-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+.banner-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.6))}
+.banner-ph div{position:absolute;z-index:1;left:max(20px,env(safe-area-inset-left,0px));right:max(20px,env(safe-area-inset-right,0px));bottom:14px}
+.banner-ph h2{font-family:var(--f-display);font-size:26px;font-weight:700;line-height:1.15}
+.banner-ph p{font-size:12px;opacity:.9}
+
+.cities{background:var(--surface);border-bottom:1px solid var(--line);
+  padding-block:8px 10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.cities-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;color:var(--muted);margin-bottom:6px}
+.badge{font-size:10px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--gold-soft);color:var(--gold)}
+.city-row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -4px;padding:0 4px}
+.city-row::-webkit-scrollbar{display:none}
+.city{flex:none;display:flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);font-size:13px;font-weight:700;color:var(--muted)}
+.city.on{background:var(--red);border-color:var(--red);color:var(--red-ink)}
+.city .iata{font-family:var(--f-mono);font-size:10px;opacity:.7}
+
+/* Main */
+main{display:flex;flex-direction:column;gap:12px;padding-block:14px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.view{display:flex;flex-direction:column;gap:12px;animation:rise .22s ease-out}
+@keyframes rise{from{transform:translateY(5px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.view{animation:none}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:var(--shadow)}
+.sec-title{display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
+.sec-title h2{font-family:var(--f-display);font-size:20px;font-weight:700;letter-spacing:-.01em}
+.sec-title p{font-size:12px;color:var(--muted);margin-top:2px}
+.label{font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;border-radius:10px;padding:7px 11px;font-size:12px;font-weight:700;white-space:nowrap;border:1px solid var(--line);background:var(--surface-2);color:var(--ink)}
+.btn.red{background:var(--red);border-color:var(--red);color:var(--red-ink)}
+.btn.jade{background:var(--jade-soft);border-color:transparent;color:var(--jade)}
+.btn.gold{background:var(--gold-soft);border-color:transparent;color:var(--gold)}
+.btn.sm{padding:5px 9px;font-size:11px;border-radius:8px}
+.btn:active,.pill:active,.tile:active,.city:active{transform:scale(.97)}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+
+/* Boarding pass */
+.pass{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.pass-main{padding:14px 16px 12px}
+.pass-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;color:var(--muted)}
+.pass-top .tag{color:var(--red);letter-spacing:.08em}
+.route{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+.port{min-width:0}
+.port b{display:block;font-family:var(--f-mono);font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.port span{font-size:11px;color:var(--muted)}
+.port.r{text-align:right}
+.fly{flex:1;display:flex;align-items:center;gap:6px;color:var(--red);min-width:40px}
+.fly i{flex:1;border-top:2px dashed var(--line)}
+.perf{position:relative;height:0;border-top:2px dashed var(--line);margin:0 14px}
+.perf::before,.perf::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+.perf::before{left:-26px}.perf::after{right:-26px}
+.pass-stub{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:center;padding:12px 16px 14px}
+.kv span{display:block;font-size:10px;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.kv b{font-family:var(--f-mono);font-size:17px;font-weight:800}
+.kv em{font-style:normal;font-size:10px;color:var(--muted);margin-left:3px;font-family:var(--f-body);font-weight:500}
+
+/* Now card */
+.now{display:flex;gap:12px;align-items:center}
+.now .big{flex:none;width:58px;height:58px;border-radius:14px;background:var(--red-soft);color:var(--red);display:grid;place-items:center;text-align:center;font-family:var(--f-mono);font-weight:800;font-size:15px;line-height:1.1}
+.now .big small{display:block;font-size:9px;font-family:var(--f-body);font-weight:700}
+.now .txt{min-width:0;flex:1}
+.now .txt b{display:block;font-size:14px}
+.now .txt p{font-size:12px;color:var(--muted)}
+
+/* App launcher */
+.apps-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.apps-head h3{font-size:14px;font-weight:900}
+.link{font-size:11px;font-weight:700;color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.app-t{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 4px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line);text-align:center;min-width:0}
+.app-t .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:13px;font-family:var(--f-cn)}
+.app-t b{font-size:11px;line-height:1.2}
+.app-t small{font-size:9.5px;color:var(--muted);line-height:1.2}
+.apps-note{margin-top:10px;font-size:12px;color:var(--muted);line-height:1.5}
+.apps-note b{color:var(--ink)}
+.ic.didi{background:var(--didi)}.ic.ali{background:var(--ali)}.ic.map{background:var(--jade)}
+
+/* Hotel / misc */
+.hotel{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.hotel h4{font-size:14px;font-weight:700;margin-top:2px}
+.hotel .cn{font-size:12px;color:var(--muted)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 4px;border-radius:14px;background:var(--surface);border:1px solid var(--line);font-size:12px;font-weight:700;box-shadow:var(--shadow)}
+.tile .e{font-size:22px;line-height:1}
+.banner{display:flex;align-items:center;gap:12px;cursor:pointer}
+.banner .e{flex:none;width:42px;height:42px;border-radius:12px;background:var(--red-soft);color:var(--red);display:grid;place-items:center;font-family:var(--f-cn);font-weight:900;font-size:18px}
+.banner .t{flex:1;min-width:0}
+.banner .t b{font-size:14px}
+.banner .t p{font-size:12px;color:var(--muted)}
+.count{display:inline-block;font-size:10px;font-weight:800;padding:1px 7px;border-radius:999px;background:var(--red);color:var(--red-ink);margin-left:6px;vertical-align:2px}
+.chev{color:var(--muted);font-size:20px}
+.ex{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:end}
+.ex label{display:block;font-size:10px;font-weight:700;color:var(--muted);margin-bottom:3px}
+.ex input,.field input{width:100%;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);font-family:var(--f-mono);font-size:16px;font-weight:700;min-width:0}
+.ex .sw{padding-bottom:10px;color:var(--muted);font-weight:700}
+.ex-rate{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:11px;color:var(--muted)}
+.ex-rate input{width:76px;padding:4px 6px;border-radius:7px;border:1px solid var(--line);background:var(--surface-2);font-family:var(--f-mono);font-size:12px;font-weight:700}
+.note{display:flex;gap:8px;font-size:12px;color:var(--muted);line-height:1.55}
+.note b{color:var(--ink)}
+
+/* Schedule */
+.sum{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border-radius:12px;background:var(--gold-soft);color:var(--gold);font-size:12px;font-weight:700}
+.day{padding:0;overflow:hidden}
+.day-h{display:flex;align-items:center;gap:8px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.day-n{flex:none;font-family:var(--f-mono);font-weight:800;font-size:12px;padding:3px 8px;border-radius:7px;background:var(--ink);color:var(--surface)}
+.day.today .day-n{background:var(--red);color:var(--red-ink)}
+.day-h h3{font-size:14px;font-weight:700;flex:1;min-width:0}
+.today-tag{font-size:10px;font-weight:800;color:var(--red);flex:none}
+.tl{list-style:none;margin:0;padding:10px 14px 12px}
+.tl li{display:grid;grid-template-columns:52px 14px 1fr;gap:8px;align-items:start;padding:6px 0;position:relative}
+.tl .tm{font-family:var(--f-mono);font-weight:800;font-size:13px;padding-top:1px}
+.tl .dot{width:10px;height:10px;border-radius:50%;border:2px solid var(--line);background:var(--surface);margin-top:5px;position:relative;z-index:1}
+.tl li::before{content:"";position:absolute;left:64px;top:0;bottom:0;border-left:2px solid var(--line)}
+.tl li:first-child::before{top:12px}.tl li:last-child::before{bottom:calc(100% - 12px)}
+.tl .tx{font-size:13px;line-height:1.5}
+.tl li.k-flight .dot{border-color:var(--red);background:var(--red)}
+.tl li.k-hotel .dot{border-color:var(--jade)}
+.tl li.k-flight .tx{font-weight:700}
+.tl li.past{opacity:.45}
+.tl li.next .tx{font-weight:700}
+.tl li.next .tm{color:var(--red)}
+.tl li.next .dot{border-color:var(--red);box-shadow:0 0 0 4px var(--red-soft)}
+.plus{font-size:9px;color:var(--muted);margin-left:2px}
+.drop{border-style:dashed;box-shadow:none;background:transparent}
+.drop h4{font-size:13px;font-weight:700;margin-bottom:6px}
+.drop ul{margin:0;padding-left:18px;font-size:12px;color:var(--muted)}
+
+/* Route */
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.flow li{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:center;position:relative;padding:5px 0}
+.flow li::before{content:"";position:absolute;left:12px;top:0;bottom:0;border-left:2px dashed var(--line)}
+.flow li:first-child::before{top:50%}.flow li:last-child::before{bottom:50%}
+.flow .n{position:relative;z-index:1;width:26px;height:26px;border-radius:50%;background:var(--red);color:var(--red-ink);display:grid;place-items:center;font-family:var(--f-mono);font-weight:800;font-size:12px}
+.flow .s{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 11px;border-radius:11px;background:var(--surface-2);border:1px solid var(--line);font-size:13px;font-weight:700}
+.spot{display:flex;flex-direction:column;gap:8px;padding:12px 0;border-top:1px solid var(--line)}
+.spot:first-of-type{border-top:0;padding-top:4px}
+.spot-h{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.spot-h h4{font-size:14px;font-weight:700}
+.chip{display:inline-block;font-size:10px;font-weight:700;padding:1px 7px;border-radius:6px;background:var(--gold-soft);color:var(--gold);margin-bottom:3px}
+.spot .cn{font-size:15px;font-weight:700}
+.spot p.d{font-size:12px;color:var(--muted)}
+
+/* Food */
+.food h4{font-size:15px;font-weight:700}
+.food .cn{font-size:20px;font-weight:900;margin-top:4px;line-height:1.25}
+.food .py{font-size:12px;color:var(--muted);font-style:italic}
+.food p.d{font-size:12.5px;color:var(--muted);margin-top:6px;padding-top:8px;border-top:1px solid var(--line)}
+.food .row{margin-top:10px}
+
+/* Phrases */
+.filters{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+.filters::-webkit-scrollbar{display:none}
+.fchip{flex:none;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:12px;font-weight:700;color:var(--muted)}
+.fchip.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.ph-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted);font-weight:700}
+.ph .kr{font-size:14px;font-weight:700;margin-top:6px}
+.ph .cnbox{margin-top:8px;padding:10px 12px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line)}
+.ph .cn{font-size:18px;font-weight:900;line-height:1.4}
+.ph .pr{font-size:12.5px;font-weight:700;color:var(--red);margin-top:4px}
+.ph .py{font-size:11.5px;color:var(--muted);font-style:italic}
+.ph .tip{font-size:12px;color:var(--muted);margin-top:8px}
+.ph .row{margin-top:10px}
+
+/* Dock + tabs */
+.dock{position:fixed;z-index:45;left:50%;transform:translateX(-50%);bottom:calc(66px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;padding:6px;border-radius:999px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.dock a{display:flex;align-items:center;gap:6px;padding:9px 16px;border-radius:999px;color:#fff;font-weight:900;font-size:13px;white-space:nowrap}
+.dock .didi{background:var(--didi)}.dock .pay{background:var(--ali)}
+.dock a:active{transform:scale(.96)}
+.tabs{position:fixed;z-index:44;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);
+  padding-bottom:env(safe-area-inset-bottom,0px);padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+.tabs-in{max-width:480px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+.tab{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 7px;font-size:10.5px;font-weight:700;color:var(--muted)}
+.tab .e{font-size:19px;line-height:1;filter:grayscale(.8);opacity:.75}
+.tab.on{color:var(--red)}
+.tab.on .e{filter:none;opacity:1}
+
+/* Sheet */
+.sheet{position:fixed;inset:0;z-index:70;display:flex;align-items:flex-end;justify-content:center}
+.sheet-bg{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.sheet-card{position:relative;width:100%;max-width:480px;max-height:88vh;display:flex;flex-direction:column;background:var(--surface);border-radius:20px 20px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.25);padding-bottom:env(safe-area-inset-bottom,0px)}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 16px;border-bottom:1px solid var(--line)}
+.sheet-head h3{font-size:16px;font-weight:900}
+.x{width:32px;height:32px;border-radius:50%;background:var(--surface-2);font-weight:700;color:var(--muted)}
+.sheet-body{overflow-y:auto;padding:14px 16px 20px;display:flex;flex-direction:column;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field>b{font-size:13px}
+.field small{font-size:11px;color:var(--muted)}
+.seg{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.seg button{padding:9px 2px;border-radius:10px;border:1px solid var(--line);background:var(--surface-2);font-size:11.5px;font-weight:700;color:var(--muted)}
+.seg button.on{border-color:var(--red);background:var(--red-soft);color:var(--red)}
+.box{padding:12px;border-radius:14px;border:1px solid var(--line);background:var(--surface-2);display:flex;flex-direction:column;gap:8px}
+.inline{display:flex;gap:6px;align-items:center}
+.inline input{flex:1}
+.check{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.check:first-child{border-top:0}
+.check input{width:20px;height:20px;accent-color:var(--jade);flex:none;margin-top:1px}
+.check b{display:block;font-size:13.5px}
+.check small{font-size:11.5px;color:var(--muted)}
+.check.done b{text-decoration:line-through;color:var(--muted)}
+.bar{height:8px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--jade)}
+.steps{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:13px}
+.steps li::marker{font-family:var(--f-mono);font-weight:800;color:var(--red)}
+
+/* Show card (taxi / order) */
+.show{position:fixed;inset:0;z-index:80;background:var(--surface);display:flex;flex-direction:column;
+  padding-block:calc(16px + env(safe-area-inset-top,0px)) calc(16px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.show-top{display:flex;justify-content:space-between;align-items:center}
+.show-top span{font-size:12px;font-weight:700;color:var(--muted)}
+.show-mid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px;text-align:center;max-width:560px;margin:0 auto;width:100%}
+.show-lead{font-family:var(--f-cn);font-size:clamp(22px,6vw,30px);font-weight:700;color:var(--red)}
+.show-cn{font-family:var(--f-cn);font-size:clamp(34px,11vw,64px);font-weight:900;line-height:1.2;word-break:break-all}
+.show-sub{font-size:14px;color:var(--muted)}
+.show-act{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:560px;margin:0 auto;width:100%}
+.show-act .btn{padding:13px;font-size:14px;border-radius:14px}
+.show-act .full{grid-column:1/-1}
+.btn.didi{background:var(--didi);border-color:var(--didi);color:#fff}
+.btn.ali{background:var(--ali);border-color:var(--ali);color:#fff}
+
+.toast{position:fixed;z-index:90;left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translate(-50%,-10px);max-width:calc(100% - 32px);
+  background:var(--ink);color:var(--surface);padding:9px 16px;border-radius:999px;font-size:12.5px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* 일본풍 디테일 */
+.hero .vjp{position:absolute;z-index:1;right:max(18px,env(safe-area-inset-right,0px));top:58px;writing-mode:vertical-rl;font-family:var(--f-mincho);font-weight:800;
+  font-size:clamp(26px,8vw,34px);letter-spacing:.32em;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.35);opacity:.92}
+.hero .vjp::before{content:"";display:block;width:12px;height:12px;border-radius:50%;background:var(--red);margin:0 auto 12px;box-shadow:0 0 0 3px rgba(255,255,255,.55)}
+.hero-top span:first-child::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#e8473f;margin-right:6px;vertical-align:1px}
+.sec-head h3::before,.sec-title h2::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:3px}
+.card{border-radius:14px}
+.tab{position:relative}
+.tab.on::before{content:"";position:absolute;top:0;left:30%;right:30%;height:3px;border-radius:0 0 3px 3px;background:var(--red)}
+.ph .cnbox{border-left:3px solid var(--red)}
+.ic.papa{background:var(--ali)}.ic.card{background:var(--gold)}.ic.vjw{background:var(--red)}
+button.app-t{font:inherit;color:inherit;cursor:pointer}
+.banner .e{font-family:var(--f-mincho)}
+@media (max-width:360px){.apps,.tiles{grid-template-columns:repeat(2,1fr)}.port b{font-size:26px}}
+</style>
+
+<div class="app">
+  <header class="top">
+    <div class="top-in">
+      <div class="brand">
+        <div class="seal" aria-hidden="true">旅</div>
+        <div style="min-width:0">
+          <h1 id="hTitle">일본 스마트 가이드</h1>
+          <p id="hSub">일정 · 동선 · 맛집 · 회화 · 지도</p>
+        </div>
+      </div>
+      <div class="top-act">
+        <button class="pill on-red" data-act="flight">✈ 비행기</button>
+        <button class="pill on-red ghost" data-act="apps">📱 앱</button>
+        <button class="pill on-red ghost" data-act="addr">📍 주소</button>
+      </div>
+    </div>
+    <div class="cities">
+      <div class="cities-head"><span>도시 선택</span><span id="prov" class="badge"></span></div>
+      <div id="cityRow" class="city-row"></div>
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+
+  <nav class="tabs" aria-label="메뉴">
+    <div class="tabs-in">
+      <button class="tab" data-tab="home"><span class="e">🏠</span>홈</button>
+      <button class="tab" data-tab="schedule"><span class="e">🗓️</span>일정</button>
+      <button class="tab" data-tab="route"><span class="e">🗺️</span>동선/주소</button>
+      <button class="tab" data-tab="food"><span class="e">🍜</span>미식·카페</button>
+      <button class="tab" data-tab="phrases"><span class="e">🗣️</span>필수회화</button>
+    </div>
+  </nav>
+</div>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-bg" data-act="close"></div>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-head"><h3 id="sheetTitle"></h3><button class="x" data-act="close" aria-label="닫기">✕</button></div>
+    <div id="sheetBody" class="sheet-body"></div>
+  </div>
+</div>
+
+<div id="show" class="show" hidden role="dialog" aria-modal="true"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+    const CITIES_DATA = [
+      {
+        id: "osaka", name: "오사카", chineseName: "大阪 · おおさか", tag: "간사이", icon: "🐙",
+        slogan: "먹다 쓰러진다는 '구이다오레'의 도시",
+        flightDep: "[도착] 1일차 10:30", flightArr: "[귀국] 4일차 19:30",
+        hotel: "난바·신사이바시 인근 호텔 (먹거리·쇼핑·교통 최상)",
+        transit: "간사이공항 → 난바는 난카이 특급 라피트로 약 40분. 시내는 지하철 미도스지선 하나로 우메다·난바·텐노지 연결",
+        spots: [
+          { name: "도톤보리", cn: "道頓堀", tag: "먹자거리", desc: "글리코 간판과 운하 따라 늘어선 오사카의 상징 먹거리 거리" },
+          { name: "오사카성", cn: "大阪城天守閣", tag: "역사명소", desc: "도요토미 히데요시의 성. 공원 산책과 천수각 전망대" },
+          { name: "신세카이 · 쓰텐카쿠", cn: "通天閣", tag: "레트로", desc: "쇼와 레트로 골목과 쿠시카츠 원조 거리" },
+          { name: "우메다 공중정원", cn: "梅田スカイビル 空中庭園展望台", tag: "야경", desc: "지상 173m 원형 옥상 전망대에서 보는 야경" }
+        ],
+        foods: [
+          { name: "타코야키", cn: "たこ焼き", pinyin: "타코야키 · takoyaki", desc: "겉은 바삭 속은 촉촉한 문어 풀빵. 도톤보리 줄 선 집이 정답" },
+          { name: "오코노미야키", cn: "お好み焼き", pinyin: "오코노미야키 · okonomiyaki", desc: "철판에 구워 소스와 마요네즈를 듬뿍 올린 오사카식 부침" },
+          { name: "쿠시카츠", cn: "串カツ", pinyin: "쿠시카츠 · kushikatsu", desc: "꼬치 튀김. 공용 소스는 '두 번 찍기 금지'가 규칙" },
+          { name: "부타만 (고기만두)", cn: "豚まん", pinyin: "부타만 · butaman", desc: "551 호라이의 육즙 가득 고기만두. 선물용 포장도 인기" }
+        ],
+        schedules: [
+          { day: "1일차", title: "도톤보리 먹방 첫날", timeline: ["10:30 간사이공항 도착", "14:00 구로몬 시장에서 해산물 꼬치 간식", "16:00 신사이바시스지 상점가 쇼핑", "19:00 도톤보리 타코야키 & 오코노미야키 저녁"] },
+          { day: "2일차", title: "오사카성 & 신세카이 레트로", timeline: ["09:30 오사카성 공원 산책 & 천수각 관람", "12:30 우메다에서 점심", "15:00 신세카이 골목 & 쓰텐카쿠 전망", "18:00 원조 쿠시카츠 저녁", "20:00 우메다 공중정원 야경"] },
+          { day: "3일차", title: "유니버설 스튜디오 재팬 하루", timeline: ["08:30 유니버설 시티역 도착 · 오픈런", "12:00 파크 안 점심", "18:00 퍼레이드·야간 어트랙션", "20:30 난바 돌아와 이자카야에서 한잔"] },
+          { day: "4일차", title: "기념품 쇼핑 & 귀국", timeline: ["10:00 돈키호테·드럭스토어 선물 쇼핑", "12:00 551 호라이 부타만 포장", "19:30 간사이공항 출발 귀국"] }
+        ],
+        routeFlow: ["난바(숙소)", "구로몬 시장", "오사카성", "신세카이", "우메다 공중정원", "도톤보리"]
+      },
+      {
+        id: "tokyo", name: "도쿄", chineseName: "東京 · とうきょう", tag: "간토", icon: "🗼",
+        slogan: "전통과 최첨단 트렌드가 교차하는 거대한 수도",
+        flightDep: "[도착] 1일차 11:00", flightArr: "[귀국] 4일차 18:30",
+        hotel: "신주쿠 또는 우에노 인근 호텔 (공항 이동·전철 환승 편리)",
+        transit: "나리타는 스카이라이너(우에노 약 45분), 하네다는 게이큐선·모노레일. 시내는 JR 야마노테선 순환선이 기본, 교통카드(Suica) 필수",
+        spots: [
+          { name: "아사쿠사 센소지", cn: "浅草寺", tag: "전통명소", desc: "가미나리몬 큰 등과 나카미세 상점가 간식 거리" },
+          { name: "시부야 스카이", cn: "SHIBUYA SKY", tag: "전망대", desc: "스크램블 교차로를 내려다보는 옥상 전망대. 해 질 녘 예약 추천" },
+          { name: "메이지 신궁", cn: "明治神宮", tag: "숲산책", desc: "하라주쿠 바로 옆, 도심 속 거대한 신사 숲" },
+          { name: "도쿄타워", cn: "東京タワー", tag: "야경", desc: "붉은 철탑 야경. 시바공원 쪽에서 보는 모습이 가장 예뻐요" }
+        ],
+        foods: [
+          { name: "스시", cn: "寿司", pinyin: "스시 · sushi", desc: "츠키지 장외시장에서 아침 스시나 해산물 덮밥" },
+          { name: "몬자야키", cn: "もんじゃ焼き", pinyin: "몬자야키 · monjayaki", desc: "츠키시마 명물. 철판에서 눌어붙여 작은 주걱으로 떠먹는 맛" },
+          { name: "텐동", cn: "天丼", pinyin: "텐동 · tendon", desc: "아사쿠사 노포의 진한 소스 튀김덮밥" },
+          { name: "츠케멘", cn: "つけ麺", pinyin: "츠케멘 · tsukemen", desc: "진한 국물에 굵은 면을 찍어 먹는 도쿄식 라멘" }
+        ],
+        schedules: [
+          { day: "1일차", title: "아사쿠사 전통 거리 & 스카이트리", timeline: ["11:00 나리타공항 도착", "14:30 아사쿠사 센소지 & 나카미세 간식", "17:00 스미다강 따라 도쿄 스카이트리", "19:30 아사쿠사 텐동 저녁"] },
+          { day: "2일차", title: "하라주쿠 · 시부야 트렌드 데이", timeline: ["09:30 메이지 신궁 숲길 산책", "11:30 하라주쿠 다케시타 거리 & 오모테산도", "14:00 오모테산도 카페 타임", "17:30 시부야 스카이 노을 전망", "19:30 시부야 이자카야 저녁"] },
+          { day: "3일차", title: "츠키지 · 긴자 · 도쿄타워", timeline: ["08:30 츠키지 장외시장 아침 스시", "11:00 긴자 쇼핑 거리", "14:00 오다이바 해변공원 & 쇼핑몰", "18:00 츠키시마 몬자야키 저녁", "20:00 도쿄타워 야경"] },
+          { day: "4일차", title: "쇼핑 마무리 & 귀국", timeline: ["09:30 우에노 아메요코 시장 & 선물 쇼핑", "12:00 츠케멘 점심", "18:30 나리타공항 출발 귀국"] }
+        ],
+        routeFlow: ["우에노(숙소)", "아사쿠사 센소지", "메이지 신궁", "시부야 스카이", "츠키지 장외시장", "도쿄타워"]
+      },
+      {
+        id: "fukuoka", name: "후쿠오카", chineseName: "福岡 · ふくおか", tag: "규슈", icon: "🍜",
+        slogan: "공항에서 시내까지 10분, 라멘과 포장마차의 도시",
+        flightDep: "[도착] 1일차 09:30", flightArr: "[귀국] 4일차 19:00",
+        hotel: "하카타역 또는 텐진 인근 호텔 (공항 지하철 직통)",
+        transit: "공항 → 하카타역 지하철 5분, 텐진 11분. 시내는 지하철·니시테쓰 버스로 충분하고 다자이후는 니시테쓰 전철",
+        spots: [
+          { name: "나카스 포장마차 거리", cn: "中洲屋台", tag: "야경먹거리", desc: "강변에 밤마다 열리는 포장마차(야타이) 거리" },
+          { name: "다자이후 텐만구", cn: "太宰府天満宮", tag: "신사", desc: "학문의 신을 모신 신사와 우메가에모치 참배길" },
+          { name: "오호리 공원", cn: "大濠公園", tag: "산책", desc: "호수 한 바퀴 산책로와 호숫가 스타벅스" },
+          { name: "후쿠오카 타워 · 모모치 해변", cn: "福岡タワー", tag: "노을", desc: "인공 해변 노을과 234m 타워 전망" }
+        ],
+        foods: [
+          { name: "돈코츠 라멘", cn: "豚骨ラーメン", pinyin: "돈코츠 라멘 · tonkotsu rāmen", desc: "진한 돼지뼈 국물과 가는 면. '카에다마(면 추가)'가 국룰" },
+          { name: "모츠나베", cn: "もつ鍋", pinyin: "모츠나베 · motsunabe", desc: "곱창과 부추, 양배추를 끓인 하카타 전골" },
+          { name: "멘타이코", cn: "明太子", pinyin: "멘타이코 · mentaiko", desc: "명란젓. 명란 주먹밥·명란 바게트로 간식처럼" },
+          { name: "미즈타키", cn: "水炊き", pinyin: "미즈타키 · mizutaki", desc: "뽀얀 닭 육수 전골. 마무리는 죽(조스이)" }
+        ],
+        schedules: [
+          { day: "1일차", title: "하카타 도착 & 포장마차의 밤", timeline: ["09:30 후쿠오카공항 도착", "12:00 하카타역 돈코츠 라멘 점심", "14:00 캐널시티 하카타 쇼핑 & 분수쇼", "16:00 구시다 신사 참배", "19:30 나카스 포장마차 거리"] },
+          { day: "2일차", title: "다자이후 신사 & 텐진 쇼핑", timeline: ["09:30 다자이후 텐만구 참배 & 우메가에모치", "12:30 참배길 카페 점심", "15:00 텐진 지하상가·다이묘 골목 쇼핑", "19:00 모츠나베 저녁"] },
+          { day: "3일차", title: "오호리 공원 & 모모치 해변 노을", timeline: ["09:30 오호리 공원 호수 산책", "11:30 후쿠오카성 터 & 마이즈루 공원", "13:00 롯폰마츠 카페 거리", "17:00 모모치 해변 노을 & 후쿠오카 타워", "19:30 미즈타키 저녁"] },
+          { day: "4일차", title: "명란 쇼핑 & 귀국", timeline: ["10:00 하카타역 명란·과자 선물 쇼핑", "12:00 마지막 라멘 한 그릇", "19:00 후쿠오카공항 출발 귀국"] }
+        ],
+        routeFlow: ["하카타역(숙소)", "캐널시티", "다자이후 텐만구", "텐진", "오호리 공원", "모모치 해변", "나카스 포장마차"]
+      },
+      {
+        id: "sapporo", name: "삿포로", chineseName: "札幌 · さっぽろ", tag: "홋카이도", icon: "❄️",
+        slogan: "하얀 눈과 라멘, 갓 뽑은 맥주의 북쪽 도시",
+        flightDep: "[도착] 1일차 12:30", flightArr: "[귀국] 4일차 17:30",
+        hotel: "스스키노 또는 삿포로역 인근 호텔 (먹거리·JR 이동 편리)",
+        transit: "신치토세공항 → 삿포로역 JR 쾌속 에어포트 약 40분. 시내는 지하철 난보쿠선, 오타루는 JR로 약 40분. 겨울엔 미끄럼 방지 신발 필수",
+        spots: [
+          { name: "오도리 공원 · TV타워", cn: "大通公園", tag: "도심", desc: "겨울 눈축제의 무대. TV타워 전망대에서 공원 한눈에" },
+          { name: "삿포로 맥주박물관", cn: "サッポロビール博物館", tag: "필수명소", desc: "붉은 벽돌 건물에서 3종 맥주 비교 시음" },
+          { name: "오타루 운하", cn: "小樽運河", tag: "근교", desc: "가스등 켜지는 운하와 오르골당, 유리공방 거리" },
+          { name: "모이와산 전망대", cn: "藻岩山展望台", tag: "야경", desc: "일본 신 3대 야경. 로프웨이로 올라가요" }
+        ],
+        foods: [
+          { name: "미소 라멘", cn: "味噌ラーメン", pinyin: "미소 라멘 · miso rāmen", desc: "버터·옥수수를 올린 진한 된장 라멘의 본고장" },
+          { name: "징기스칸", cn: "ジンギスカン", pinyin: "징기스칸 · jingisukan", desc: "투구 모양 불판에 굽는 양고기 구이" },
+          { name: "수프카레", cn: "スープカレー", pinyin: "수프카레 · sūpu karē", desc: "큼직한 채소가 들어간 맑은 카레. 매운 단계 선택" },
+          { name: "카이센동", cn: "海鮮丼", pinyin: "카이센동 · kaisendon", desc: "성게·연어알·게살을 올린 해산물 덮밥" }
+        ],
+        schedules: [
+          { day: "1일차", title: "도착 & 스스키노 라멘의 밤", timeline: ["12:30 신치토세공항 도착", "15:30 오도리 공원 & TV타워 전망대", "17:00 삿포로 시계탑 사진", "19:00 라멘 요코초에서 미소 라멘"] },
+          { day: "2일차", title: "오타루 운하 당일치기", timeline: ["09:30 JR로 오타루 이동", "10:30 오타루 운하 산책", "12:00 사카이마치 거리 해산물 덮밥 점심", "14:00 오르골당 & 르타오 디저트", "19:00 삿포로 돌아와 징기스칸 저녁"] },
+          { day: "3일차", title: "맥주박물관 & 모이와산 야경", timeline: ["08:00 니조시장 아침 카이센동", "11:00 삿포로 맥주박물관 시음", "14:00 롯카테이 카페에서 디저트", "17:30 모이와산 로프웨이 야경", "20:00 수프카레 저녁"] },
+          { day: "4일차", title: "과자 쇼핑 & 귀국", timeline: ["09:30 삿포로역 다이마루 과자·선물 쇼핑", "11:30 신치토세공항 이동 (공항 안 라멘도장·쇼핑)", "17:30 신치토세공항 출발 귀국"] }
+        ],
+        routeFlow: ["스스키노(숙소)", "오도리 공원", "니조시장", "삿포로 맥주박물관", "모이와산", "오타루 운하"]
+      },
+      {
+        id: "okinawa", name: "오키나와", chineseName: "沖縄 · おきなわ", tag: "오키나와", icon: "🌺",
+        slogan: "에메랄드빛 바다와 느긋한 섬 시간",
+        flightDep: "[도착] 1일차 10:30", flightArr: "[귀국] 4일차 13:30",
+        hotel: "나하 국제거리 인근 호텔 (1일차) · 북부 리조트 (선택)",
+        transit: "나하 시내는 모노레일(유이레일), 북부 츄라우미·해변은 렌터카가 가장 편해요. 한국 운전면허 + 국제운전면허증 필요, 좌측통행",
+        spots: [
+          { name: "국제거리", cn: "国際通り", tag: "번화가", desc: "나하 중심 1.6km 기념품·먹거리 거리" },
+          { name: "슈리성 공원", cn: "首里城公園", tag: "역사명소", desc: "류큐 왕국의 성. 복원 공사 모습도 볼 수 있어요" },
+          { name: "츄라우미 수족관", cn: "沖縄美ら海水族館", tag: "필수명소", desc: "고래상어가 헤엄치는 초대형 수조" },
+          { name: "아메리칸 빌리지", cn: "美浜アメリカンビレッジ", tag: "노을", desc: "미국풍 거리와 선셋 비치" }
+        ],
+        foods: [
+          { name: "오키나와 소바", cn: "沖縄そば", pinyin: "오키나와 소바 · okinawa soba", desc: "돼지 육수에 두툼한 면, 삼겹 조림(소키)을 올린 국수" },
+          { name: "고야 참프루", cn: "ゴーヤーチャンプルー", pinyin: "고야 참푸루 · gōyā chanpurū", desc: "여주·두부·달걀 볶음. 섬의 가정식" },
+          { name: "타코라이스", cn: "タコライス", pinyin: "타코라이스 · tako raisu", desc: "타코 속재료를 밥에 올린 오키나와 명물" },
+          { name: "블루씰 아이스크림", cn: "ブルーシール", pinyin: "부루시루 · burū shīru", desc: "자색고구마·소금쿠키 맛 아이스크림" }
+        ],
+        schedules: [
+          { day: "1일차", title: "나하 도착 & 국제거리", timeline: ["10:30 나하공항 도착", "13:30 렌터카 픽업 또는 모노레일로 시내", "15:00 슈리성 공원 산책", "18:00 국제거리 & 마키시 공설시장 저녁"] },
+          { day: "2일차", title: "북부 드라이브 & 츄라우미", timeline: ["09:00 렌터카로 북부 출발 (약 2시간)", "11:00 츄라우미 수족관 관람", "13:30 비세 후쿠기 가로수길 산책", "15:30 코우리 대교 & 코우리섬 해변", "19:00 리조트 근처 저녁"] },
+          { day: "3일차", title: "해변 & 아메리칸 빌리지", timeline: ["10:00 만좌모 절벽 전망", "12:00 타코라이스 점심", "14:00 해변에서 스노클링·휴식", "17:30 아메리칸 빌리지 선셋", "19:30 오키나와 이자카야 저녁"] },
+          { day: "4일차", title: "섬 기념품 & 귀국", timeline: ["09:00 세나가지마 우미카지 테라스 바다 카페", "10:00 렌터카 반납 & 공항 이동", "13:30 나하공항 출발 귀국"] }
+        ],
+        routeFlow: ["나하(숙소)", "슈리성 공원", "츄라우미 수족관", "코우리섬", "아메리칸 빌리지", "국제거리"]
+      },
+      {
+        id: "kyoto", name: "교토", chineseName: "京都 · きょうと", tag: "간사이", icon: "⛩️",
+        slogan: "천 년의 사찰과 골목이 살아 있는 옛 수도",
+        flightDep: "[도착] 1일차 10:30", flightArr: "[귀국] 4일차 19:30",
+        hotel: "교토역 또는 시조 가와라마치 인근 호텔 (버스·전철 환승 편리)",
+        transit: "간사이공항 → 교토역 JR 특급 하루카 약 75분. 시내는 버스가 붐비니 지하철·게이한·한큐 전철과 섞어 쓰기. 아침 일찍 움직이면 인파를 피해요",
+        spots: [
+          { name: "후시미 이나리 신사", cn: "伏見稲荷大社", tag: "필수명소", desc: "끝없이 이어지는 주홍빛 센본 도리이" },
+          { name: "기요미즈데라", cn: "清水寺", tag: "세계유산", desc: "절벽 위 나무 무대와 니넨자카·산넨자카 골목" },
+          { name: "아라시야마 대나무숲", cn: "嵐山 竹林の小径", tag: "산책", desc: "하늘을 덮은 대나무 길과 도게쓰교 다리" },
+          { name: "기온 하나미코지", cn: "祇園 花見小路", tag: "옛거리", desc: "목조 찻집이 늘어선 게이샤의 거리" }
+        ],
+        foods: [
+          { name: "유도후", cn: "湯豆腐", pinyin: "유도후 · yudōfu", desc: "다시마 국물에 데운 부드러운 두부 요리" },
+          { name: "니신소바", cn: "にしんそば", pinyin: "니신소바 · nishin soba", desc: "달콤하게 조린 청어를 올린 교토 명물 소바" },
+          { name: "말차 디저트", cn: "抹茶パフェ", pinyin: "맛차 파훼 · matcha pafe", desc: "우지 말차 파르페와 말차 아이스" },
+          { name: "오반자이", cn: "おばんざい", pinyin: "오반자이 · obanzai", desc: "제철 채소로 만든 교토식 가정 반찬 정식" }
+        ],
+        schedules: [
+          { day: "1일차", title: "기온 & 기요미즈데라", timeline: ["10:30 간사이공항 도착", "14:30 니시키 시장 먹거리 산책", "16:00 기요미즈데라 & 산넨자카 골목", "18:30 기온 하나미코지 저녁 산책", "19:30 가모강변 오반자이 저녁"] },
+          { day: "2일차", title: "후시미 이나리 & 말차의 날", timeline: ["08:00 후시미 이나리 센본 도리이 (이른 아침 추천)", "11:30 우지 이동 · 뵤도인", "13:00 우지 말차 디저트", "17:00 교토역 빌딩 전망", "19:00 교토 라멘 저녁"] },
+          { day: "3일차", title: "아라시야마 하루", timeline: ["08:30 아라시야마 대나무숲 (사람 적은 시간)", "10:30 도게쓰교 & 덴류지 정원", "12:30 유도후 점심", "15:00 금각사(킨카쿠지)", "18:30 폰토초 골목 저녁"] },
+          { day: "4일차", title: "기념품 & 귀국", timeline: ["09:30 교토역 말차 과자·야쓰하시 쇼핑", "11:00 니신소바 점심", "19:30 간사이공항 출발 귀국"] }
+        ],
+        routeFlow: ["교토역(숙소)", "후시미 이나리", "기요미즈데라", "기온", "아라시야마", "금각사"]
+      },
+      {
+        id: "nagoya", name: "나고야", chineseName: "名古屋 · なごや", tag: "주부", icon: "🏯",
+        slogan: "황금 샤치호코의 성과 진한 맛의 '나고야메시'",
+        flightDep: "[도착] 1일차 11:30", flightArr: "[귀국] 4일차 18:30",
+        hotel: "나고야역 또는 사카에 인근 호텔 (공항 메이테쓰 직통)",
+        transit: "주부공항 → 나고야역 메이테쓰 뮤스카 약 30분. 시내는 지하철 히가시야마선·메이조선. 지브리파크는 리니모 전철 (예약 필수)",
+        spots: [
+          { name: "나고야성", cn: "名古屋城", tag: "역사명소", desc: "금빛 샤치호코와 화려한 혼마루 궁전" },
+          { name: "오스 상점가", cn: "大須商店街", tag: "먹자거리", desc: "간식·빈티지·전자상가가 섞인 활기찬 아케이드" },
+          { name: "아쓰타 신궁", cn: "熱田神宮", tag: "신사", desc: "1900년 역사의 숲속 신궁" },
+          { name: "지브리파크", cn: "ジブリパーク", tag: "테마파크", desc: "지브리 애니 속 세상. 날짜 지정 예매 필수" }
+        ],
+        foods: [
+          { name: "히쓰마부시", cn: "ひつまぶし", pinyin: "히쓰마부시 · hitsumabushi", desc: "장어덮밥을 그대로, 양념 올려, 오차즈케로 3번 즐기기" },
+          { name: "미소카츠", cn: "味噌カツ", pinyin: "미소카츠 · miso katsu", desc: "진한 핫초 된장 소스를 끼얹은 돈카츠" },
+          { name: "테바사키", cn: "手羽先", pinyin: "테바사키 · tebasaki", desc: "후추 듬뿍 달콤짭짤 닭날개 튀김" },
+          { name: "기시멘", cn: "きしめん", pinyin: "기시멘 · kishimen", desc: "넓적하고 매끈한 나고야식 우동" }
+        ],
+        schedules: [
+          { day: "1일차", title: "나고야성 & 오스 상점가", timeline: ["11:30 주부공항 도착", "14:30 나고야성 & 혼마루 궁전", "17:00 오스 상점가 간식 산책", "19:00 테바사키 & 맥주 저녁"] },
+          { day: "2일차", title: "지브리파크 하루", timeline: ["09:00 리니모 타고 지브리파크 이동", "10:00 지브리 대창고 · 청춘의 언덕", "13:00 파크 안 점심", "18:30 나고야 돌아와 미소카츠 저녁"] },
+          { day: "3일차", title: "아쓰타 신궁 & 사카에", timeline: ["09:30 아쓰타 신궁 숲길 참배", "11:30 히쓰마부시 점심", "14:00 도요타 산업기술기념관", "17:00 사카에 오아시스21 & TV타워", "19:30 이자카야 저녁"] },
+          { day: "4일차", title: "나고야 모닝 & 귀국", timeline: ["08:30 코메다 커피 '모닝' 아침 (커피+토스트)", "10:30 나고야역 선물 쇼핑", "18:30 주부공항 출발 귀국"] }
+        ],
+        routeFlow: ["나고야역(숙소)", "나고야성", "오스 상점가", "아쓰타 신궁", "사카에", "지브리파크"]
+      },
+      {
+        id: "miyakojima", name: "미야코지마", chineseName: "宮古島 · みやこじま", tag: "오키나와 · 섬", icon: "🏝️",
+        slogan: "'일본의 몰디브', 미야코 블루 바다에 빠지는 섬",
+        flightDep: "[도착] 1일차 11:00", flightArr: "[귀국] 4일차 12:30",
+        hotel: "히라라 시내 호텔 또는 이라부섬·마에하마 리조트",
+        transit: "공항은 이라부섬의 시모지시마공항(SHI). 버스가 거의 없어 렌터카가 필수예요. 국제운전면허증 + 한국 면허 지참, 좌측통행. 섬과 섬은 다리로 연결",
+        spots: [
+          { name: "요나하 마에하마 비치", cn: "与那覇前浜ビーチ", tag: "필수해변", desc: "동양 최고라 불리는 7km 새하얀 모래사장" },
+          { name: "이라부 대교", cn: "伊良部大橋", tag: "드라이브", desc: "무료 다리 중 일본 최장 3.5km 바다 위 드라이브" },
+          { name: "스나야마 비치", cn: "砂山ビーチ", tag: "포토스팟", desc: "모래언덕 너머 바위 아치가 있는 해변" },
+          { name: "히가시헨나자키", cn: "東平安名崎", tag: "절경", desc: "바다로 길게 뻗은 곶과 하얀 등대" }
+        ],
+        foods: [
+          { name: "미야코 소바", cn: "宮古そば", pinyin: "미야코 소바 · miyako soba", desc: "고기를 면 아래 숨겨 담는 섬 스타일 소바" },
+          { name: "미야코규 (흑소)", cn: "宮古牛", pinyin: "미야코규 · miyako gyū", desc: "섬에서 키운 귀한 와규 스테이크·야키니쿠" },
+          { name: "망고", cn: "マンゴー", pinyin: "망고 · mangō", desc: "7~8월 제철 완숙 망고와 망고 빙수" },
+          { name: "유키시오 소프트", cn: "雪塩ソフトクリーム", pinyin: "유키시오 소후토 · yukishio sofuto", desc: "미야코 바다 소금을 뿌린 단짠 아이스크림" }
+        ],
+        schedules: [
+          { day: "1일차", title: "도착 & 이라부섬 바다", timeline: ["11:00 시모지시마공항 도착", "13:00 렌터카 픽업 후 미야코 소바 점심", "14:30 시모지시마 17END 바다 산책", "16:00 이라부 대교 드라이브", "18:30 마에하마 비치 노을"] },
+          { day: "2일차", title: "남쪽 해변 & 등대", timeline: ["09:30 요나하 마에하마 비치 해수욕", "12:30 쿠리마 대교 건너 쿠리마섬 카페 점심", "15:00 히가시헨나자키 곶 & 등대", "17:30 유키시오 제염소 소금 아이스크림", "19:30 미야코규 야키니쿠 저녁"] },
+          { day: "3일차", title: "북쪽 섬 투어 & 스노클링", timeline: ["09:00 이케마 대교 & 이케마섬 드라이브", "11:00 스노클링 투어 (거북이 만나기)", "14:00 스나야마 비치 바위 아치", "16:30 시마노에키 미야코 시장에서 망고·간식", "19:30 히라라 시내 이자카야"] },
+          { day: "4일차", title: "섬 기념품 & 귀국", timeline: ["08:30 호텔 조식 후 바다 산책", "10:00 렌터카 반납 & 공항 이동", "12:30 시모지시마공항 출발 귀국"] }
+        ],
+        routeFlow: ["히라라(숙소)", "이라부 대교", "마에하마 비치", "쿠리마섬", "히가시헨나자키", "이케마섬", "스나야마 비치"]
+      },
+      {
+        id: "takamatsu", name: "다카마쓰", chineseName: "高松 · たかまつ", tag: "시코쿠 · 가가와", icon: "🎨",
+        slogan: "사누키 우동과 예술의 섬으로 떠나는 소도시 여행",
+        flightDep: "[도착] 1일차 10:00", flightArr: "[귀국] 4일차 15:00",
+        hotel: "다카마쓰역·가와라마치 인근 호텔 (페리 터미널 도보권)",
+        transit: "공항 → 다카마쓰역 리무진버스 약 40분. 시내는 고토덴 전철, 나오시마는 다카마쓰항 페리 약 50분. 우동 투어엔 렌터카도 편해요",
+        spots: [
+          { name: "리쓰린 공원", cn: "栗林公園", tag: "명승정원", desc: "소나무와 연못이 어우러진 일본 최고 수준의 정원" },
+          { name: "나오시마 (노란 호박)", cn: "直島 宮浦港", tag: "예술섬", desc: "구사마 야요이 호박과 지추미술관이 있는 예술섬" },
+          { name: "야시마", cn: "屋島", tag: "전망", desc: "세토 내해 섬들이 한눈에 보이는 고원 전망대" },
+          { name: "고토히라궁 (곤피라상)", cn: "金刀比羅宮", tag: "신사", desc: "785계단 끝 바다의 신을 모신 신사" }
+        ],
+        foods: [
+          { name: "사누키 우동", cn: "讃岐うどん", pinyin: "사누키 우동 · sanuki udon", desc: "쫄깃한 면발의 본고장. 한 그릇 300~500엔대 셀프 가게도 많아요" },
+          { name: "호네츠키도리", cn: "骨付鳥", pinyin: "호네츠키도리 · honetsukidori", desc: "뼈째 구운 마늘 후추 닭다리. 맥주 안주 최고" },
+          { name: "가마타마 우동", cn: "釜玉うどん", pinyin: "가마타마 · kamatama", desc: "갓 삶은 면에 날달걀과 간장을 비벼 먹는 우동" },
+          { name: "올리브 소프트", cn: "オリーブソフト", pinyin: "오리부 소후토 · orību sofuto", desc: "쇼도시마 올리브로 만든 아이스크림" }
+        ],
+        schedules: [
+          { day: "1일차", title: "도착 & 리쓰린 공원", timeline: ["10:00 다카마쓰공항 도착", "12:30 셀프 우동 가게에서 첫 우동", "14:00 리쓰린 공원 정원 산책 & 찻집", "17:00 기타하마 앨리 바다 카페", "19:00 호네츠키도리 저녁"] },
+          { day: "2일차", title: "예술섬 나오시마", timeline: ["08:15 다카마쓰항 페리 탑승", "09:30 미야노우라항 빨간 호박", "10:30 지추미술관 관람 (예약제)", "13:00 혼무라 이에 프로젝트 골목 & 점심", "16:00 노란 호박 사진 후 페리로 귀환"] },
+          { day: "3일차", title: "우동 순례 & 곤피라상", timeline: ["09:00 아침 우동 가게 두 곳 순례", "11:00 고토히라궁 785계단 참배", "14:00 야시마 전망대 세토 내해 풍경", "18:30 가와라마치 이자카야 저녁"] },
+          { day: "4일차", title: "우동 선물 & 귀국", timeline: ["09:30 다카마쓰역 앞 우동 선물 쇼핑", "11:00 마지막 가마타마 우동", "15:00 다카마쓰공항 출발 귀국"] }
+        ],
+        routeFlow: ["다카마쓰역(숙소)", "리쓰린 공원", "기타하마 앨리", "나오시마", "고토히라궁", "야시마"]
+      },
+      {
+        id: "yonago", name: "요나고", chineseName: "米子 · よなご", tag: "산인 · 돗토리", icon: "🏜️",
+        slogan: "사막 같은 모래언덕과 온천, 요괴 마을의 산인 여행",
+        flightDep: "[도착] 1일차 11:00", flightArr: "[귀국] 4일차 14:00",
+        hotel: "요나고역 인근 또는 가이케 온천 료칸",
+        transit: "요나고공항은 시내에서 차로 약 25분. 명소가 넓게 흩어져 있어 렌터카가 가장 편해요 (국제운전면허증). 사카이미나토·마쓰에는 JR로도 갈 수 있어요",
+        spots: [
+          { name: "돗토리 사구", cn: "鳥取砂丘", tag: "필수명소", desc: "바다 옆에 펼쳐진 일본 최대급 모래언덕. 낙타 체험도" },
+          { name: "미즈키 시게루 로드", cn: "水木しげるロード", tag: "요괴마을", desc: "'게게게의 기타로' 요괴 동상 170여 개가 있는 거리" },
+          { name: "아다치 미술관", cn: "足立美術館", tag: "정원", desc: "일본 정원 랭킹 1위를 오래 지킨 그림 같은 정원" },
+          { name: "마쓰에성", cn: "松江城", tag: "역사명소", desc: "국보로 지정된 검은 천수각과 호리카와 유람선" }
+        ],
+        foods: [
+          { name: "대게 (마쓰바가니)", cn: "松葉ガニ", pinyin: "마츠바가니 · matsuba gani", desc: "11~3월 제철 대게. 사카이미나토 시장이 저렴해요" },
+          { name: "이즈모 소바", cn: "出雲そば", pinyin: "이즈모 소바 · izumo soba", desc: "메밀 껍질째 갈아 진한 향, 3단 찬합에 담는 소바" },
+          { name: "규코츠 라멘", cn: "牛骨ラーメン", pinyin: "규코츠 라멘 · gyūkotsu rāmen", desc: "돗토리 명물 소뼈 육수 라멘. 달큰하고 깔끔" },
+          { name: "카이센동", cn: "海鮮丼", pinyin: "카이센동 · kaisendon", desc: "일본 최대급 어항 사카이미나토의 해산물 덮밥" }
+        ],
+        schedules: [
+          { day: "1일차", title: "도착 & 가이케 온천", timeline: ["11:00 요나고공항 도착", "13:00 렌터카 픽업 후 규코츠 라멘 점심", "14:30 사카이미나토 미즈키 시게루 로드", "17:00 가이케 온천 료칸 체크인 & 온천욕", "19:00 료칸 가이세키 저녁"] },
+          { day: "2일차", title: "돗토리 사구 드라이브", timeline: ["09:00 돗토리 방향 드라이브 (약 1시간 30분)", "10:30 돗토리 사구 & 낙타 체험", "12:30 모래 미술관 관람", "14:00 사구 앞 스나바 커피", "18:30 요나고 돌아와 해산물 이자카야"] },
+          { day: "3일차", title: "아다치 미술관 & 마쓰에", timeline: ["09:30 아다치 미술관 정원", "12:00 이즈모 소바 점심", "14:00 마쓰에성 & 호리카와 유람선", "17:00 신지호 노을", "19:00 마쓰에 향토요리 저녁"] },
+          { day: "4일차", title: "시장 & 귀국", timeline: ["08:30 사카이미나토 수산물 직판장 카이센동 아침", "11:00 렌터카 반납 & 공항 이동", "14:00 요나고공항 출발 귀국"] }
+        ],
+        routeFlow: ["요나고(숙소)", "미즈키 시게루 로드", "가이케 온천", "돗토리 사구", "아다치 미술관", "마쓰에성"]
+      }
+    ];
+
+    const ESSENTIAL_PHRASES = [
+      { category:"결제 & 계산", icon:"💳", kr:"카드로 계산할 수 있나요?", cn:"カードで払えますか？", pinyin:"Kādo de haraemasu ka?", pron:"[카-도 데 하라에마스 카?]", tip:"작은 식당·노점은 현금만 받는 곳이 아직 있어요. 입구 스티커를 먼저 보세요." },
+      { category:"결제 & 계산", icon:"💴", kr:"계산해 주세요.", cn:"お会計お願いします。", pinyin:"Okaikei onegai shimasu.", pron:"[오카이케- 오네가이 시마스]", tip:"식당에서는 자리에서 손을 들고 말하거나, 계산서를 들고 카운터로 가요." },
+      { category:"결제 & 계산", icon:"🧾", kr:"면세 되나요? (여권 있어요)", cn:"免税できますか？パスポートあります。", pinyin:"Menzei dekimasu ka? Pasupōto arimasu.", pron:"[멘제- 데키마스 카? 파스포-토 아리마스]", tip:"한 매장에서 5,000엔 이상(세금 제외) 사면 면세. 여권 실물이 필요해요." },
+      { category:"결제 & 계산", icon:"📱", kr:"교통카드(IC카드)로 계산할게요.", cn:"ICカードでお願いします。", pinyin:"Ai shī kādo de onegai shimasu.", pron:"[아이시- 카-도 데 오네가이 시마스]", tip:"편의점·자판기·전철 모두 Suica·ICOCA 같은 교통카드로 결제돼요." },
+      { category:"결제 & 계산", icon:"🛍️", kr:"봉투는 필요 없어요.", cn:"袋はいりません。", pinyin:"Fukuro wa irimasen.", pron:"[후쿠로 와 이리마셍]", tip:"일본은 비닐봉투가 유료(3~5엔)예요." },
+      { category:"식당 & 주문", icon:"🙋", kr:"두 명이에요.", cn:"二人です。", pinyin:"Futari desu.", pron:"[후타리 데스]", tip:"한 명은 '히토리데스(一人です)', 세 명은 '산닌데스(三人です)'. 손가락으로 보여줘도 돼요." },
+      { category:"식당 & 주문", icon:"📖", kr:"한국어(영어) 메뉴판 있나요?", cn:"韓国語のメニューはありますか？", pinyin:"Kankokugo no menyū wa arimasu ka?", pron:"[캉코쿠고 노 메뉴- 와 아리마스 카?]", tip:"없으면 파파고 카메라 번역을 켜고 메뉴판을 비춰 보세요." },
+      { category:"식당 & 주문", icon:"👉", kr:"이거 주세요.", cn:"これをください。", pinyin:"Kore o kudasai.", pron:"[코레 오 쿠다사이]", tip:"메뉴 사진을 가리키며 말하면 가장 확실해요. 두 개는 '후타츠(二つ)'." },
+      { category:"식당 & 주문", icon:"⭐", kr:"추천 메뉴는 뭐예요?", cn:"おすすめは何ですか？", pinyin:"Osusume wa nan desu ka?", pron:"[오스스메 와 난 데스 카?]", tip:"가게 대표 메뉴를 바로 알려줘요." },
+      { category:"식당 & 주문", icon:"🎫", kr:"식권은 어디서 사요?", cn:"食券はどこで買いますか？", pinyin:"Shokken wa doko de kaimasu ka?", pron:"[쇽켄 와 도코 데 카이마스 카?]", tip:"라멘·우동 가게는 입구 자판기에서 식권을 먼저 사는 곳이 많아요." },
+      { category:"식당 & 주문", icon:"💧", kr:"물 주세요. / 앞접시 주세요.", cn:"お水ください。取り皿ください。", pinyin:"Omizu kudasai. Torizara kudasai.", pron:"[오미즈 쿠다사이. 토리자라 쿠다사이]", tip:"물은 무료예요. 셀프 물통이 있는 가게도 많아요." },
+      { category:"식당 & 주문", icon:"🚭", kr:"금연석으로 부탁해요.", cn:"禁煙席でお願いします。", pinyin:"Kin'enseki de onegai shimasu.", pron:"[킹엔세키 데 오네가이 시마스]", tip:"오래된 이자카야는 아직 흡연석이 있는 곳이 있어요." },
+      { category:"식당 & 주문", icon:"🍺", kr:"생맥주 하나 주세요.", cn:"生ビールひとつください。", pinyin:"Nama bīru hitotsu kudasai.", pron:"[나마 비-루 히토츠 쿠다사이]", tip:"이자카야 첫 주문의 국룰! 자릿세(오토시) 안주가 함께 나올 수 있어요." },
+      { category:"식당 & 주문", icon:"⏳", kr:"얼마나 기다려야 해요?", cn:"どのくらい待ちますか？", pinyin:"Dono kurai machimasu ka?", pron:"[도노 쿠라이 마치마스 카?]", tip:"인기 가게는 입구 명단에 이름을 적고 기다려요." },
+      { category:"식당 & 주문", icon:"🍱", kr:"포장해 주세요.", cn:"持ち帰りでお願いします。", pinyin:"Mochikaeri de onegai shimasu.", pron:"[모치카에리 데 오네가이 시마스]", tip:"매장에서 먹으면 '텐나이(店内)'예요." },
+      { category:"택시 & 이동", icon:"🚕", kr:"여기로 가 주세요.", cn:"ここまでお願いします。", pinyin:"Koko made onegai shimasu.", pron:"[코코 마데 오네가이 시마스]", tip:"택시카드 화면을 보여주며 말하세요. 택시 뒷문은 자동으로 열리니 손대지 마세요." },
+      { category:"택시 & 이동", icon:"🚉", kr:"○○역은 어디예요?", cn:"〇〇駅はどこですか？", pinyin:"〇〇 eki wa doko desu ka?", pron:"[○○ 에키 와 도코 데스 카?]", tip:"○○에 역 이름을 넣어 말해요. 지도 화면을 같이 보여주면 더 쉬워요." },
+      { category:"택시 & 이동", icon:"🚃", kr:"이 전철 ○○에 가나요?", cn:"この電車は〇〇に行きますか？", pinyin:"Kono densha wa 〇〇 ni ikimasu ka?", pron:"[코노 덴샤 와 ○○ 니 이키마스 카?]", tip:"급행·쾌속은 작은 역을 지나칠 수 있어요. 타기 전에 꼭 확인!" },
+      { category:"택시 & 이동", icon:"🧳", kr:"짐을 맡길 수 있나요?", cn:"荷物を預けられますか？", pinyin:"Nimotsu o azukeraremasu ka?", pron:"[니모츠 오 아즈케라레마스 카?]", tip:"체크인 전·체크아웃 후에 호텔 프런트에서 무료로 맡아줘요." },
+      { category:"택시 & 이동", icon:"🚗", kr:"주차장이 어디예요?", cn:"駐車場はどこですか？", pinyin:"Chūshajō wa doko desu ka?", pron:"[츄-샤죠- 와 도코 데스 카?]", tip:"렌터카 여행(오키나와·미야코지마·요나고) 필수 문장." },
+      { category:"쇼핑 & 관광", icon:"💰", kr:"이거 얼마예요?", cn:"これはいくらですか？", pinyin:"Kore wa ikura desu ka?", pron:"[코레 와 이쿠라 데스 카?]", tip:"가격표는 '세금 포함(税込)'인지 '세금 별도(税抜)'인지 확인하세요." },
+      { category:"쇼핑 & 관광", icon:"👕", kr:"입어 봐도 돼요?", cn:"試着してもいいですか？", pinyin:"Shichaku shite mo ii desu ka?", pron:"[시차쿠 시테모 이이 데스 카?]", tip:"탈의실에서는 신발을 벗고 들어가는 곳이 많아요." },
+      { category:"쇼핑 & 관광", icon:"📏", kr:"더 큰(작은) 사이즈 있나요?", cn:"大きい（小さい）サイズはありますか？", pinyin:"Ōkii (chiisai) saizu wa arimasu ka?", pron:"[오-키- (치-사이) 사이즈 와 아리마스 카?]", tip:"일본 사이즈는 한국보다 조금 작게 나오는 편이에요." },
+      { category:"쇼핑 & 관광", icon:"📸", kr:"사진 좀 찍어 주시겠어요?", cn:"写真を撮ってもらえますか？", pinyin:"Shashin o totte moraemasu ka?", pron:"[샤싱 오 톳테 모라에마스 카?]", tip:"신사·사찰 실내와 상점가는 촬영 금지 표시를 꼭 확인하세요." },
+      { category:"쇼핑 & 관광", icon:"🎟️", kr:"입장권 어른 두 장 주세요.", cn:"大人二枚お願いします。", pinyin:"Otona nimai onegai shimasu.", pron:"[오토나 니마이 오네가이 시마스]", tip:"어린이는 '코도모(子ども)'예요." },
+      { category:"쇼핑 & 관광", icon:"🕘", kr:"몇 시까지 해요?", cn:"何時までですか？", pinyin:"Nanji made desu ka?", pron:"[난지 마데 데스 카?]", tip:"관광지는 17시 전후로 일찍 닫는 곳이 많아요." },
+      { category:"소통 & 언어", icon:"🙇", kr:"실례합니다. (말 걸 때)", cn:"すみません。", pinyin:"Sumimasen.", pron:"[스미마셍]", tip:"부를 때·지나갈 때·사과할 때 모두 쓰는 만능 말이에요." },
+      { category:"소통 & 언어", icon:"🙏", kr:"감사합니다.", cn:"ありがとうございます。", pinyin:"Arigatō gozaimasu.", pron:"[아리가토- 고자이마스]", tip:"가게를 나설 때 '고치소-사마데시타(ごちそうさまでした · 잘 먹었습니다)'도 좋아요." },
+      { category:"소통 & 언어", icon:"🗣️", kr:"일본어를 잘 못해요. 번역기 봐 주세요.", cn:"日本語が苦手です。翻訳を見てください。", pinyin:"Nihongo ga nigate desu. Hon'yaku o mite kudasai.", pron:"[니홍고 가 니가테 데스. 홍야쿠 오 미테 쿠다사이]", tip:"파파고 화면을 보여주며 이 문장을 들려주면 대부분 친절하게 도와줘요." },
+      { category:"숙소 & 생활", icon:"🚻", kr:"화장실은 어디예요?", cn:"トイレはどこですか？", pinyin:"Toire wa doko desu ka?", pron:"[토이레 와 도코 데스 카?]", tip:"편의점·역 화장실은 대부분 무료로 쓸 수 있어요." },
+      { category:"숙소 & 생활", icon:"🏨", kr:"체크인 부탁합니다. 예약한 ○○입니다.", cn:"チェックインお願いします。予約した〇〇です。", pinyin:"Chekkuin onegai shimasu. Yoyaku shita 〇〇 desu.", pron:"[첵쿠인 오네가이 시마스. 요야쿠 시타 ○○ 데스]", tip:"○○에 영문 이름을 말하고 여권을 함께 주세요." },
+      { category:"숙소 & 생활", icon:"♨️", kr:"온천(대욕장)은 몇 시까지예요?", cn:"大浴場は何時までですか？", pinyin:"Daiyokujō wa nanji made desu ka?", pron:"[다이요쿠죠- 와 난지 마데 데스 카?]", tip:"탕에 들어가기 전 몸을 씻고, 수건은 탕에 넣지 않는 게 예절이에요." },
+      { category:"숙소 & 생활", icon:"💊", kr:"두통약(감기약) 있나요?", cn:"頭痛薬（風邪薬）はありますか？", pinyin:"Zutsūyaku (kazegusuri) wa arimasu ka?", pron:"[즈츠-야쿠 (카제구스리) 와 아리마스 카?]", tip:"드럭스토어 약사에게 이 문장을 보여주세요." },
+      { category:"숙소 & 생활", icon:"🆘", kr:"도와주세요! 경찰(구급차)을 불러 주세요.", cn:"助けてください！警察（救急車）を呼んでください。", pinyin:"Tasukete kudasai! Keisatsu (kyūkyūsha) o yonde kudasai.", pron:"[타스케테 쿠다사이! 케-사츠 (큐-큐-샤) 오 욘데 쿠다사이]", tip:"경찰 110, 구급·화재 119. 주변 사람에게 화면을 크게 보여주세요." }
+    ];
+
+/* =====================================================================
+   도시별 추가 정보 (공항 코드 · 일본어 지명 · 인천 출발 비행시간)
+   arrive: 1일차 공항 → 시내 이동 안내
+   ===================================================================== */
+const EXTRA = {
+  osaka:      { iata:"KIX", cn:"大阪",     hotelCn:"大阪市中央区難波",           fly:105, arrive:"난카이 라피트로 난바 이동" },
+  tokyo:      { iata:"NRT", cn:"東京",     hotelCn:"東京都台東区上野",           fly:140, arrive:"스카이라이너로 우에노 이동" },
+  fukuoka:    { iata:"FUK", cn:"福岡",     hotelCn:"福岡市博多区博多駅前",       fly:80,  arrive:"지하철로 하카타역 이동(5분)" },
+  sapporo:    { iata:"CTS", cn:"札幌",     hotelCn:"札幌市中央区すすきの",       fly:160, arrive:"JR 쾌속 에어포트로 삿포로 이동" },
+  okinawa:    { iata:"OKA", cn:"那覇",     hotelCn:"沖縄県那覇市国際通り",       fly:140, arrive:"렌터카 픽업 또는 유이레일로 시내 이동" },
+  kyoto:      { iata:"KIX", cn:"京都",     hotelCn:"京都市下京区京都駅前",       fly:105, arrive:"JR 특급 하루카로 교토역 이동(75분)" },
+  nagoya:     { iata:"NGO", cn:"名古屋",   hotelCn:"名古屋市中村区名駅",         fly:110, arrive:"메이테쓰 뮤스카로 나고야역 이동" },
+  miyakojima: { iata:"SHI", cn:"宮古島",   hotelCn:"沖縄県宮古島市平良",         fly:165, arrive:"렌터카 픽업 후 시내 이동" },
+  takamatsu:  { iata:"TAK", cn:"高松",     hotelCn:"香川県高松市浜ノ町 高松駅", fly:95,  arrive:"리무진버스로 다카마쓰역 이동" },
+  yonago:     { iata:"YGJ", cn:"米子",     hotelCn:"鳥取県米子市 米子駅",       fly:90,  arrive:"렌터카 픽업 후 시내 이동" }
+};
+
+/* =====================================================================
+   도시 대표 사진 (위키미디어 공용 · 출처 표시) — photos/credits.json 과 같은 내용
+   ===================================================================== */
+const PHOTOS = {
+  osaka:      { artist:"Martin Falbisoner", license:"CC BY-SA 4.0", file:"Dotonbori, Osaka, at night, November 2016.jpg" },
+  tokyo:      { artist:"Kakidai", license:"CC BY-SA 4.0", file:"Tokyo Tower at night 7.JPG" },
+  fukuoka:    { artist:"STA3816", license:"CC BY-SA 3.0", file:"Nakasu01.jpg" },
+  sapporo:    { artist:"ノボホショコロトソ", license:"CC BY 4.0", file:"Sapporo TV Tower and Odori Park 01.jpg" },
+  okinawa:    { artist:"MaedaAkihiko", license:"CC0", file:"Kouri-Beach.jpg" },
+  kyoto:      { artist:"Basile Morin", license:"CC BY-SA 4.0", file:"Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg" },
+  nagoya:     { artist:"Base64", license:"CC BY-SA 3.0", file:"Nagoya Castle(Larger).jpg" },
+  miyakojima: { artist:"663highland", license:"CC BY 2.5", file:"Yonahamaehama Miyakojima Okinawa Japan02bs3s4592.jpg" },
+  takamatsu:  { artist:"KimonBerlin", license:"CC BY-SA 2.0", file:"Ritsurin Garden, Takamatsu 3-27 (26501902471).jpg" },
+  yonago:     { artist:"Suicasmo", license:"CC BY-SA 4.0", file:"Tottori Sand Dunes 20170128-8.jpg" }
+};
+
+function photoSrc(id){ return `photos/${id}.jpg`; }
+function photoCredit(id){
+  const p = PHOTOS[id]; if (!p) return "";
+  return `<a class="credit" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p.file)}" target="_blank" rel="noopener">Photo: ${esc(p.artist)} · ${esc(p.license)}</a>`;
+}
+function heroHtml(c){
+  return `
+  <section class="hero" aria-label="${esc(c.name)} 대표 사진">
+    <img src="${photoSrc(c.id)}" alt="${esc(c.name)} 풍경" onerror="this.remove()">
+    <div class="hero-top"><span>JAPAN TRIP</span><span>${nightsLabel(S.days)} · ${c.iata}</span></div>
+    <span class="vjp" aria-hidden="true">${esc(c.cn)}</span>
+    <div class="hero-in">
+      <span class="hcn">${esc(c.chineseName)}</span>
+      <h2>${esc(c.name)}</h2>
+      <p class="slogan">${esc(c.slogan)}</p>
+      <div class="hero-cta">
+        <button class="btn red" data-tab="schedule">일정 보기 →</button>
+        <button class="btn glass" data-act="flight">✈ 비행기 시간</button>
+      </div>
+    </div>
+    ${photoCredit(c.id)}
+  </section>`;
+}
+let cityGrid = false;
+function cityCardsHtml(){
+  return `
+  <div class="sec-head">
+    <h3>어디로 떠나세요?</h3>
+    <div class="cc-ctl">
+      ${cityGrid ? "" : `<button class="arrow" data-act="ccPrev" aria-label="이전 도시들">‹</button><button class="arrow" data-act="ccNext" aria-label="다음 도시들">›</button>`}
+      <button class="btn sm" data-act="ccAll" aria-pressed="${cityGrid}">${cityGrid ? "접기" : `전체 보기 ${CITIES_DATA.length}`}</button>
+    </div>
+  </div>
+  <div class="citycards ${cityGrid ? "grid" : ""}" id="cityCards" tabindex="0" aria-label="도시 목록">
+    ${CITIES_DATA.map(x => `
+      <button class="ccard ${x.id === S.city ? "on" : ""}" data-city="${x.id}" aria-pressed="${x.id === S.city}">
+        <span class="ph"><img src="${photoSrc(x.id)}" alt="" loading="lazy" onerror="this.remove()"><i>${(EXTRA[x.id]||{}).iata||""}</i></span>
+        <b>${esc(x.name)}</b><small>${esc(x.tag)}</small>
+      </button>`).join("")}
+  </div>`;
+}
+function bannerHtml(c){
+  const t = { schedule:["나의 일정", `${nightsLabel(S.days)} 맞춤 일정표`], route:["동선 & 주소", "택시카드로 쉽게 이동하기"],
+              food:["미식 & 카페", "꼭 가볼 맛집과 카페"], phrases:["필수 회화", "말하기 버튼으로 바로 통하는 문장"] }[S.tab] || ["", ""];
+  return `
+  <section class="banner-ph">
+    <img src="${photoSrc(c.id)}" alt="" onerror="this.remove()">
+    <div><p>${esc(c.name)} · ${esc(c.chineseName)}</p><h2>${t[0]}</h2><p>${t[1]}</p></div>
+    ${photoCredit(c.id)}
+  </section>`;
+}
+
+/* =====================================================================
+   도시별 필수 맛집 · 먹자거리
+   cn: 구글지도 검색용 일본어 이름 / addr: 일본어 위치 (지점 이전이 있을 수 있어 지도 검색으로 최종 확인)
+   ===================================================================== */
+const EATS = {
+  osaka: [
+    { name:"미즈노 (美津の)", cn:"美津の 道頓堀", addr:"大阪市中央区道頓堀", menu:"야마이모야키 · 오코노미야키", tip:"미슐랭 빕구르망 단골 가게. 점심 오픈 직후가 줄이 짧아요" },
+    { name:"와나카 센니치마에 본점 (わなか)", cn:"たこ焼き わなか 千日前本店", addr:"大阪市中央区難波千日前", menu:"타코야키 · 오오이리(4종 맛 세트)", tip:"난바 그랜드 가게쓰 앞. 갓 구운 걸 서서 먹는 맛" },
+    { name:"쿠시카츠 다루마 신세카이 총본점 (だるま)", cn:"串かつだるま 新世界総本店", addr:"大阪市浪速区恵美須東", menu:"쿠시카츠 모둠 · 양배추(무료)", tip:"소스 두 번 찍기 금지! 양배추로 소스를 떠서 뿌리면 OK" },
+    { name:"구로몬 시장 (黒門市場)", cn:"黒門市場", addr:"大阪市中央区日本橋", menu:"참치 · 성게 · 해산물 꼬치", tip:"오전~이른 오후에 가야 가게가 다 열려 있어요" }
+  ],
+  tokyo: [
+    { name:"츠키지 장외시장 (築地場外市場)", cn:"築地場外市場", addr:"東京都中央区築地", menu:"아침 스시 · 해산물 덮밥 · 계란말이", tip:"7~10시가 가장 활기차요. 일요일·수요일은 쉬는 가게가 많아요" },
+    { name:"다이코쿠야 덴푸라 (大黒家天麩羅)", cn:"大黒家天麩羅 浅草", addr:"東京都台東区浅草", menu:"에비텐동(새우 튀김덮밥)", tip:"센소지 옆 노포. 진한 갈색 소스가 특징이에요" },
+    { name:"츠키시마 몬자 스트리트 (月島もんじゃストリート)", cn:"月島もんじゃストリート", addr:"東京都中央区月島", menu:"몬자야키 · 오코노미야키", tip:"가게가 70곳 넘게 모여 있어요. 점원이 구워 주는 곳을 고르면 편해요" },
+    { name:"아메요코 시장 (アメ横)", cn:"アメ横商店街", addr:"東京都台東区上野", menu:"해산물 꼬치 · 과일 · 길거리 간식", tip:"우에노 숙소에서 걸어서 가는 재래시장" }
+  ],
+  fukuoka: [
+    { name:"이치란 본사 총본점 (一蘭)", cn:"一蘭 本社総本店", addr:"福岡市博多区中洲", menu:"돈코츠 라멘 · 카에다마", tip:"1인 칸막이 좌석. 주문 용지에 맛·매운 정도를 체크해요" },
+    { name:"간소 나가하마야 (元祖長浜屋)", cn:"元祖長浜屋", addr:"福岡市中央区長浜", menu:"나가하마 라멘 (메뉴가 단 하나)", tip:"식권 사고 '카타(면 단단하게)'라고 말하면 현지인 느낌" },
+    { name:"나카스 포장마차 거리 (中洲屋台)", cn:"中洲屋台", addr:"福岡市博多区中洲", menu:"라멘 · 꼬치 · 오뎅", tip:"18시 무렵부터 열려요. 비 오는 날은 쉬는 곳이 많아요" }
+  ],
+  sapporo: [
+    { name:"원조 삿포로 라멘 요코초 (ラーメン横丁)", cn:"元祖さっぽろラーメン横丁", addr:"札幌市中央区南5条西3丁目", menu:"미소 라멘 · 버터콘 라멘", tip:"좁은 골목에 라멘집 10여 곳. 줄 짧은 곳도 다 맛있어요" },
+    { name:"징기스칸 다루마 본점 (だるま)", cn:"成吉思汗だるま 本店", addr:"札幌市中央区南5条西4丁目", menu:"징기스칸(양고기 구이)", tip:"카운터석 10여 개. 저녁엔 대기 각오, 옷에 냄새가 배요" },
+    { name:"수프카레 GARAKU (ガラク)", cn:"スープカレー GARAKU", addr:"札幌市中央区南2条西2丁目", menu:"치킨 수프카레 · 토핑 추가", tip:"매운 단계와 밥 양을 고르는 방식. 3단계면 한국인에게 적당" },
+    { name:"니조 시장 (二条市場)", cn:"二条市場", addr:"札幌市中央区南3条東1丁目", menu:"카이센동 · 게 · 성게", tip:"아침 7시부터 문 여는 식당이 있어요" }
+  ],
+  okinawa: [
+    { name:"다이이치 마키시 공설시장 (第一牧志公設市場)", cn:"第一牧志公設市場", addr:"沖縄県那覇市松尾", menu:"1층에서 산 해산물을 2층 식당에서 조리", tip:"국제거리 바로 옆. 열대어·바닷가재 등 신기한 해산물" },
+    { name:"슈리 소바 (首里そば)", cn:"首里そば", addr:"沖縄県那覇市首里赤田町", menu:"오키나와 소바", tip:"슈리성 근처 인기 소바집. 점심에 일찍 품절될 수 있어요" },
+    { name:"킹타코스 긴 본점 (キングタコス)", cn:"キングタコス 金武本店", addr:"沖縄県国頭郡金武町", menu:"타코라이스 치즈 야채", tip:"타코라이스 원조로 알려진 가게. 북부 드라이브 길에 들르기" }
+  ],
+  kyoto: [
+    { name:"니시키 시장 (錦市場)", cn:"錦市場", addr:"京都市中京区錦小路通", menu:"두유 도넛 · 다시마키 계란 · 문어 꼬치", tip:"'교토의 부엌'. 걸으면서 먹기는 금지인 곳이 많아 가게 앞에서 먹어요" },
+    { name:"소혼케 니신소바 마쓰바 본점 (松葉)", cn:"総本家にしんそば 松葉 本店", addr:"京都市東山区四条大橋東入ル", menu:"니신소바(청어 소바)", tip:"니신소바를 처음 만든 가게. 시조 대교 바로 옆" },
+    { name:"아라시야마 유도후 (嵐山 湯豆腐)", cn:"嵐山 湯豆腐", addr:"京都市右京区嵯峨天龍寺", menu:"유도후 정식", tip:"덴류지 주변에 유도후 가게가 모여 있어요. 지도에서 평점 확인" }
+  ],
+  nagoya: [
+    { name:"아쓰타 호라이켄 본점 (あつた蓬莱軒)", cn:"あつた蓬莱軒 本店", addr:"名古屋市熱田区神戸町", menu:"히쓰마부시(장어덮밥)", tip:"히쓰마부시 원조. 아쓰타 신궁 참배와 묶으면 좋아요. 대기 길어요" },
+    { name:"야바톤 야바초 본점 (矢場とん)", cn:"矢場とん 矢場町本店", addr:"名古屋市中区大須", menu:"와라지 미소카츠 · 텟판 돈카츠", tip:"오스 상점가 근처. 돼지 캐릭터 간판이 눈에 띄어요" },
+    { name:"세카이노 야마짱 (世界の山ちゃん)", cn:"世界の山ちゃん 本店", addr:"名古屋市中区栄", menu:"환상의 테바사키(닭날개)", tip:"나고야 곳곳에 지점이 있어 숙소 근처로 가도 돼요" }
+  ],
+  miyakojima: [
+    { name:"고자 소바야 (古謝そば屋)", cn:"古謝そば屋", addr:"沖縄県宮古島市平良", menu:"미야코 소바 · 소키 소바", tip:"제면소가 운영하는 오래된 소바집" },
+    { name:"유키시오 제염소 (雪塩製塩所)", cn:"雪塩製塩所", addr:"沖縄県宮古島市平良狩俣", menu:"유키시오 소프트 아이스크림 · 소금 선물", tip:"이케마 대교 가는 길에 있어요. 소금 맛 비교 시식도" },
+    { name:"시마노에키 미야코 (島の駅みやこ)", cn:"島の駅みやこ", addr:"沖縄県宮古島市平良久貝", menu:"망고 · 열대과일 · 섬 간식 · 도시락", tip:"현지 직판장. 망고 제철(7~8월)엔 선물 택배도 보내요" }
+  ],
+  takamatsu: [
+    { name:"우동바카 이치다이 (うどんバカ一代)", cn:"手打十段 うどんバカ一代", addr:"香川県高松市多賀町", menu:"가마바타 우동(버터 달걀 우동)", tip:"아침 6시부터 열어요. 셀프 방식이라 주문 순서를 보고 따라 하기" },
+    { name:"잇카쿠 다카마쓰점 (一鶴)", cn:"骨付鳥 一鶴 高松店", addr:"香川県高松市鍛冶屋町", menu:"호네츠키도리 · 오야(쫄깃) / 히나(부드러움)", tip:"처음이면 부드러운 '히나도리' 추천. 남은 기름에 주먹밥 찍어 먹기" },
+    { name:"지쿠세이 (竹清)", cn:"竹清 うどん", addr:"香川県高松市亀岡町", menu:"반숙달걀 튀김 우동", tip:"점심에만 여는 인기 셀프 우동집" }
+  ],
+  yonago: [
+    { name:"사카이미나토 수산물 직판센터 (水産物直売センター)", cn:"境港水産物直売センター", addr:"鳥取県境港市竹内団地", menu:"카이센동 · 대게 · 생선회", tip:"아침 일찍 열어요. 대게는 겨울(11~3월) 제철" },
+    { name:"야쿠모안 (八雲庵)", cn:"八雲庵 松江", addr:"島根県松江市北堀町", menu:"와리고 소바(3단 이즈모 소바)", tip:"마쓰에성 옆 무사 저택 정원 속 소바집" },
+    { name:"사구 회관 (砂丘会館)", cn:"砂丘会館", addr:"鳥取県鳥取市福部町湯山", menu:"해산물 덮밥 · 기념품", tip:"돗토리 사구 바로 앞 휴게소 겸 식당" }
+  ]
+};
+
+/* =====================================================================
+   도시별 카페 추천 (카페 거리 · 찻집 위주 — 개별 가게는 지도에서 고르기)
+   ===================================================================== */
+const CAFES = {
+  osaka: [
+    { name:"나카자키초 카페 거리 (中崎町)", cn:"中崎町 カフェ", addr:"大阪市北区中崎", menu:"옛 목조 주택을 고친 골목 카페", tip:"우메다에서 걸어서 10분. 사진 찍기 좋은 레트로 골목" },
+    { name:"호리에 · 미나미센바 (堀江)", cn:"南堀江 カフェ", addr:"大阪市西区南堀江", menu:"트렌디 카페 · 편집숍", tip:"신사이바시에서 걸어서 갈 수 있는 감성 거리" }
+  ],
+  tokyo: [
+    { name:"기요스미시라카와 (清澄白河)", cn:"清澄白河 カフェ", addr:"東京都江東区白河", menu:"로스터리 카페 거리 · 정원", tip:"블루보틀 일본 1호점이 있는 '커피 마을'" },
+    { name:"스타벅스 리저브 로스터리 도쿄", cn:"スターバックス リザーブ ロースタリー 東京", addr:"東京都目黒区青葉台", menu:"초대형 로스터리 · 한정 음료", tip:"나카메구로 강변. 벚꽃 시즌엔 대기 각오" },
+    { name:"오모테산도 (表参道)", cn:"表参道 カフェ", addr:"東京都渋谷区神宮前", menu:"디저트 카페 · 팬케이크", tip:"일정표 2일차 카페 타임 장소" }
+  ],
+  fukuoka: [
+    { name:"스타벅스 오호리 공원점", cn:"スターバックス 福岡大濠公園店", addr:"福岡市中央区大濠公園", menu:"호수 전망 테라스 카페", tip:"아침 산책 후 호수 앞 자리 추천" },
+    { name:"롯폰마츠 · 야쿠인 카페 거리 (六本松)", cn:"六本松 カフェ", addr:"福岡市中央区六本松", menu:"동네 로스터리 · 베이커리 · 서점 카페", tip:"츠타야 서점이 있는 롯폰마츠 421 주변" }
+  ],
+  sapporo: [
+    { name:"롯카테이 삿포로 본점 (六花亭)", cn:"六花亭 札幌本店", addr:"札幌市中央区北4条西6丁目", menu:"마루세이 버터샌드 · 카페 디저트", tip:"2층 카페에서만 파는 메뉴가 있어요" },
+    { name:"기타카로 삿포로 본관 (北菓楼)", cn:"北菓楼 札幌本館", addr:"札幌市中央区北1条西5丁目", menu:"슈크림 · 바움쿠헨 · 카페", tip:"옛 도서관 건물을 고친 서가 카페" },
+    { name:"르타오 본점 (LeTAO)", cn:"小樽洋菓子舗ルタオ 本店", addr:"北海道小樽市堺町", menu:"더블 프로마주 치즈케이크", tip:"오타루 당일치기 디저트 코스" }
+  ],
+  okinawa: [
+    { name:"세나가지마 우미카지 테라스 (ウミカジテラス)", cn:"瀬長島ウミカジテラス", addr:"沖縄県豊見城市瀬長", menu:"하얀 계단식 오션뷰 카페 · 팬케이크", tip:"공항에서 차로 15분. 귀국 전 들르기 딱 좋아요" },
+    { name:"코우리섬 해변 카페 (古宇利島)", cn:"古宇利島 カフェ", addr:"沖縄県国頭郡今帰仁村古宇利", menu:"바다 전망 카페 · 새우 트럭", tip:"코우리 대교를 건너자마자 카페가 모여 있어요" }
+  ],
+  kyoto: [
+    { name:"%아라비카 교토 히가시야마 (% ARABICA)", cn:"% ARABICA 京都 東山", addr:"京都市東山区星野町", menu:"카페라테 · 스페셜티 커피", tip:"야사카 탑 근처. 아침 일찍 가면 줄이 짧아요" },
+    { name:"기온 쓰지리 본점 (祇園辻利)", cn:"祇園辻利 祇園本店", addr:"京都市東山区祇園町南側", menu:"말차 소프트 · 말차 파르페", tip:"우지 말차 노포. 2층은 '사료 쓰지리' 카페" },
+    { name:"나카무라 도키치 본점 (中村藤吉)", cn:"中村藤吉本店 宇治", addr:"京都府宇治市宇治壱番", menu:"말차 젤리 · 말차 파르페", tip:"우지 일정에 맞춰 가요. 대기표를 먼저 받아 두기" }
+  ],
+  nagoya: [
+    { name:"코메다 커피 (コメダ珈琲店)", cn:"コメダ珈琲店", addr:"名古屋市", menu:"모닝 세트(오전 커피 주문 시 토스트 무료) · 시로노와르", tip:"나고야 '모닝' 문화의 대표. 오전 11시까지" },
+    { name:"가쿠오잔 카페 거리 (覚王山)", cn:"覚王山 カフェ", addr:"名古屋市千種区覚王山", menu:"골목 카페 · 디저트", tip:"닛타이지 절 참배길에 있는 조용한 동네" }
+  ],
+  miyakojima: [
+    { name:"쿠리마섬 카페 (来間島)", cn:"来間島 カフェ", addr:"沖縄県宮古島市下地来間", menu:"열대과일 파르페 · 망고 빙수", tip:"쿠리마 대교 건너 작은 섬. 전망대 근처 카페가 인기" },
+    { name:"이케마섬 카페 (池間島)", cn:"池間島 カフェ", addr:"沖縄県宮古島市平良池間", menu:"오션뷰 카페 · 수제 버거", tip:"이케마 대교 드라이브 중간에 쉬어 가기" }
+  ],
+  takamatsu: [
+    { name:"기타하마 앨리 (北浜alley)", cn:"北浜alley", addr:"香川県高松市北浜町", menu:"옛 창고를 고친 바다 앞 카페·잡화점", tip:"페리 터미널 근처. 해 질 녘 바다가 예뻐요" },
+    { name:"리쓰린 공원 기쿠게쓰테이 (掬月亭)", cn:"栗林公園 掬月亭", addr:"香川県高松市栗林町", menu:"말차 · 화과자", tip:"정원 연못 위에 떠 있는 듯한 다실" }
+  ],
+  yonago: [
+    { name:"스나바 커피 (すなば珈琲)", cn:"すなば珈琲 鳥取駅前店", addr:"鳥取県鳥取市栄町", menu:"핸드드립 · 모래 이름 메뉴", tip:"'스타벅스는 없지만 스나바(모래밭)는 있다'로 유명해진 카페" },
+    { name:"아다치 미술관 찻집 (喫茶室)", cn:"足立美術館 喫茶室", addr:"島根県安来市古川町", menu:"정원 전망 커피 · 말차", tip:"통유리 너머 정원을 바라보는 자리" }
+  ]
+};
+
+/* =====================================================================
+   일본 필수 앱 · 링크
+   구글지도와 Visit Japan Web은 일반 링크(설치돼 있으면 앱으로 열림), 파파고는 앱 호출
+   ===================================================================== */
+const UA = navigator.userAgent || "";
+const IS_ANDROID = /Android/i.test(UA);
+const IS_IOS = /iPhone|iPad|iPod/i.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const APPS = {
+  papago: {
+    name:"파파고 (Papago)", short:"파파고", what:"메뉴판·간판 사진 번역, 일본어 대화 통역",
+    scheme:"papago://", pkg:"com.naver.labs.translator",
+    play:"https://play.google.com/store/apps/details?id=com.naver.labs.translator",
+    ios:"https://apps.apple.com/app/id1147874819"
+  }
+};
+const GMAPS = "https://www.google.com/maps";
+const VJW = "https://www.vjw.digital.go.jp/";
+function appHref(key){
+  const a = APPS[key];
+  if (IS_ANDROID) {
+    const i = a.scheme.indexOf("://");
+    const scheme = a.scheme.slice(0, i), rest = a.scheme.slice(i + 3);
+    return `intent://${rest}#Intent;scheme=${scheme};package=${a.pkg};S.browser_fallback_url=${encodeURIComponent(a.play)};end`;
+  }
+  return a.scheme;
+}
+function gmapSearch(q, cityJp){
+  return `${GMAPS}/search/?api=1&query=${encodeURIComponent(cityJp && !String(q).includes(cityJp) ? q + " " + cityJp : q)}`;
+}
+function gmapDir(q, cityJp){
+  return `${GMAPS}/dir/?api=1&destination=${encodeURIComponent(cityJp && !String(q).includes(cityJp) ? q + " " + cityJp : q)}`;
+}
+
+/* =====================================================================
+   상태 (이 기기에만 저장)
+   ===================================================================== */
+const store = {
+  get(k, d){ try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch(e){ return d; } },
+  set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+};
+const S = Object.assign(
+  { city:"osaka", tab:"home", days:4, custom:false, arr:630, dep:1170, start:"", rate:9.3, checks:{}, pcat:"전체" },
+  store.get("jpTripGuide", {})
+);
+S.tab = "home";
+function save(){
+  store.set("jpTripGuide", { city:S.city, days:S.days, custom:S.custom, arr:S.arr, dep:S.dep, start:S.start, rate:S.rate, checks:S.checks, pcat:S.pcat });
+}
+function city(){
+  const c = CITIES_DATA.find(x => x.id === S.city) || CITIES_DATA[0];
+  return Object.assign({}, c, EXTRA[c.id] || { iata:"---", cn:"", hotelCn:c.hotel, fly:120 });
+}
+
+/* =====================================================================
+   유틸
+   ===================================================================== */
+const $ = id => document.getElementById(id);
+const pad = n => String(n).padStart(2, "0");
+function esc(s){ return String(s ?? "").replace(/[&<>"']/g, ch => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[ch])); }
+function fmt(m){ const d = Math.floor(m / 1440); const x = ((m % 1440) + 1440) % 1440; return { t:`${pad(Math.floor(x/60))}:${pad(x%60)}`, d }; }
+function hm(m){ return fmt(m).t; }
+function toMin(v){ const p = String(v).match(/(\d{1,2}):(\d{2})/); return p ? (+p[1]) * 60 + (+p[2]) : null; }
+function nightsLabel(d){ return `${d-1}박 ${d}일`; }
+function flightTimes(){
+  if (S.custom) return { arr:S.arr, dep:S.dep };
+  const c = city();
+  return { arr: toMin(c.flightDep) ?? 810, dep: toMin(c.flightArr) ?? 930 };
+}
+function nowMin(){ const n = new Date(); return n.getHours() * 60 + n.getMinutes(); }
+function tripDayIndex(){
+  if (!S.start) return null;
+  const s = new Date(S.start + "T00:00:00");
+  if (isNaN(s)) return null;
+  const n = new Date(); const t = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+  return Math.round((t - s) / 86400000);
+}
+function dateOfDay(i){
+  if (!S.start) return "";
+  const s = new Date(S.start + "T00:00:00"); if (isNaN(s)) return "";
+  s.setDate(s.getDate() + i);
+  return `${s.getMonth()+1}/${s.getDate()} (${"일월화수목금토"[s.getDay()]})`;
+}
+
+/* =====================================================================
+   비행기 시간 기반 일정 엔진
+   - 1일차: 도착 + 입국/이동(약 1시간 50분) 이후의 원래 일정만 남김
+   - 마지막 날: 이륙 2시간 30분 전 공항 도착, 그 1시간 전 호텔 출발
+   - 시간이 안 맞아 빠진 일정은 "놓친 추천"으로 따로 보여줌
+   ===================================================================== */
+const AIRPORT_RE = /공항|귀국|항공편|체크인/;
+function parseItem(s){ const m = String(s).match(/^(\d{1,2}):(\d{2})\s+(.*)$/); return m ? { t:(+m[1])*60 + (+m[2]), text:m[3] } : null; }
+function baseDay(c, i){ return ((c.schedules[i] || {}).timeline || []).map(parseItem).filter(x => x && !AIRPORT_RE.test(x.text)); }
+const EXTRA_DAYS = [
+  c => ({ title:"근교 명소 & 예술 거리 산책", items:[
+    [600, `${c.name} 근교 신사·옛 마을 방문`], [780, "현지인 인기 숨은 맛집 점심"],
+    [930, "전통 찻집에서 말차 한 잔 & 휴식"], [1170, "전망 좋은 곳에서 마지막 야경 감상"] ] }),
+  c => ({ title:"박물관·공연 문화 데이", items:[
+    [600, `${c.name} 대표 박물관 또는 정원 관람`], [780, `${(c.foods[2]||c.foods[0]).name} 점심`],
+    [930, "온천·센토(대중목욕탕)에서 피로 풀기"], [1140, "이자카야 골목에서 현지 분위기 즐기기"] ] }),
+  c => ({ title:"쇼핑 & 카페 투어", items:[
+    [630, "트렌디한 거리·편집숍 구경"], [780, "브런치 카페 & 베이커리"],
+    [930, "돈키호테·드럭스토어에서 과자·화장품 선물 쇼핑"], [1140, "여행 마무리 만찬"] ] })
+];
+function buildSchedule(c, days, arr, dep){
+  const out = [], dropped = [];
+  const ready = arr + 110;
+  // 1일차
+  const d1 = [
+    { t:arr, text:`${c.name} 공항 도착 · 입국 심사 후 ${c.arrive || "전철로 시내 이동"}`, k:"flight" },
+    { t:arr + 100, text:`${c.hotel.split("(")[0].trim()} 숙소 체크인 · 짐 풀기`, k:"hotel" }
+  ];
+  const b1 = baseDay(c, 0);
+  b1.forEach(x => (x.t >= ready && x.t <= 23*60) ? d1.push(x) : dropped.push({ day:1, ...x }));
+  const firstKept = d1.slice(2).sort((a,b)=>a.t-b.t)[0];
+  if (ready <= 21*60 && (!firstKept || firstKept.t - ready >= 150)) {
+    d1.push({ t:ready + 20, text:`숙소 근처 가볍게 산책 · ${c.spots[1] ? c.spots[1].name : "번화가"} 둘러보기` });
+  }
+  if (ready > 21*60 && d1.length === 2) d1.push({ t:ready + 10, text:"편의점 야식 사서 휴식 (내일을 위해 체력 충전!)" });
+  out.push({ title:`도착 & ${c.name} 첫날`, items:d1 });
+
+  // 중간 날
+  const mids = days - 2;
+  for (let i = 0; i < mids; i++) {
+    if (i < 2 && c.schedules[i + 1]) {
+      out.push({ title:c.schedules[i + 1].title, items:baseDay(c, i + 1) });
+    } else {
+      const e = EXTRA_DAYS[(i - 2) % EXTRA_DAYS.length](c);
+      out.push({ title:e.title, items:e.items.map(([t, text]) => ({ t, text })) });
+    }
+  }
+  if (days === 3 && c.schedules[2]) baseDay(c, 2).forEach(x => dropped.push({ day:3, ...x }));
+
+  // 마지막 날
+  const atAirport = dep - 150, leave = atAirport - 60;
+  const last = [];
+  baseDay(c, 3).forEach(x => (x.t + 90 <= leave) ? last.push(x) : dropped.push({ day:days, ...x }));
+  if (leave > 12*60 + 30) {
+    last.push({ t:11*60 + 30, text:"체크아웃 후 프런트에 짐 맡기기 (荷物を預ける)", k:"hotel" });
+    if (!last.some(x => /점심|식사|만찬|정식/.test(x.text)) && leave >= 13*60 + 30)
+      last.push({ t:12*60 + 15, text:`마지막 식사: ${(c.foods[3] || c.foods[0]).name}` });
+    last.push({ t:leave, text:"호텔에서 짐 찾아 공항으로 이동 (전철·리무진버스·렌터카)", k:"hotel" });
+  } else {
+    if (!last.length && leave >= 8*60 + 30) last.push({ t:Math.max(7*60 + 30, leave - 90), text:"호텔 조식 후 짐 정리" });
+    last.push({ t:leave, text:"체크아웃 후 바로 공항으로 이동 (전철·리무진버스·렌터카)", k:"hotel" });
+  }
+  last.push({ t:atAirport, text:"공항 도착 · 체크인/출국 심사 (남은 동전은 공항 편의점에서)", k:"flight" });
+  last.push({ t:dep, text:"귀국편 이륙 ✈ 수고하셨어요!", k:"flight" });
+  out.push({ title:"마무리 & 귀국", items:last });
+
+  out.forEach(d => d.items.sort((a, b) => a.t - b.t));
+  return { days:out, dropped };
+}
+
+/* =====================================================================
+   렌더링
+   ===================================================================== */
+function renderChrome(){
+  const c = city();
+  $("hTitle").textContent = `${c.name} ${S.days}일 스마트 가이드`;
+  $("hSub").textContent = `${nightsLabel(S.days)} · ${c.chineseName}`;
+  $("prov").textContent = c.tag;
+  $("cityRow").innerHTML = CITIES_DATA.map(x => `
+    <button class="city ${x.id === S.city ? "on" : ""}" data-city="${x.id}">
+      <span>${x.icon}</span><span>${esc(x.name)}</span><span class="iata">${(EXTRA[x.id]||{}).iata||""}</span>
+    </button>`).join("");
+  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("on", b.dataset.tab === S.tab));
+  document.querySelectorAll("[data-app]").forEach(a => a.setAttribute("href", appHref(a.dataset.app)));
+}
+
+function nowCard(c, plan){
+  const idx = tripDayIndex();
+  if (idx === null) return `
+    <div class="card now">
+      <div class="big">D-?<small>출발일</small></div>
+      <div class="txt"><b>출발일을 넣어 보세요</b><p>D-day와 여행 중 "지금 다음 일정"을 알려드려요.</p></div>
+      <button class="btn sm" data-act="flight">설정</button>
+    </div>`;
+  if (idx < 0) {
+    const done = PREP.filter(p => S.checks[p.id]).length;
+    return `
+    <div class="card now">
+      <div class="big">D-${-idx}<small>출발까지</small></div>
+      <div class="txt"><b>준비물 ${done}/${PREP.length} 완료</b><p>Visit Japan Web 등록과 교통카드 준비는 한국에서 미리 해 두세요.</p></div>
+      <button class="btn sm jade" data-act="prep">체크</button>
+    </div>`;
+  }
+  if (idx >= S.days) return `
+    <div class="card now">
+      <div class="big">끝<small>여행 완료</small></div>
+      <div class="txt"><b>${esc(c.name)} 여행 수고하셨어요</b><p>다음 여행 날짜를 넣으면 새로 계산해 드려요.</p></div>
+      <button class="btn sm" data-act="flight">새 일정</button>
+    </div>`;
+  const day = plan.days[idx];
+  const nm = nowMin();
+  const next = day.items.find(x => x.t >= nm - 20);
+  return `
+    <div class="card now">
+      <div class="big">${idx + 1}일차<small>지금</small></div>
+      <div class="txt">
+        ${next ? `<b><span class="mono">${hm(next.t)}</span> ${esc(next.text)}</b><p>${esc(day.title)}</p>`
+               : `<b>오늘 일정 끝!</b><p>푹 쉬고 내일 일정도 확인해 보세요.</p>`}
+      </div>
+      <button class="btn sm" data-tab="schedule">일정</button>
+    </div>`;
+}
+
+function appTilesHtml(){
+  return `
+    <div class="apps">
+      <a class="app-t" href="${GMAPS}" target="_blank" rel="noopener"><span class="ic map">地図</span><b>구글지도</b><small>길찾기·전철</small></a>
+      <a class="app-t" href="#" data-app="papago"><span class="ic papa">訳</span><b>파파고</b><small>사진 번역</small></a>
+      <button class="app-t" data-act="ic"><span class="ic card">IC</span><b>교통카드</b><small>Suica 쓰는 법</small></button>
+      <a class="app-t" href="${VJW}" target="_blank" rel="noopener"><span class="ic vjw">入国</span><b>입국 QR</b><small>Visit Japan Web</small></a>
+    </div>
+    <p class="apps-note">💡 일본은 <b>현금 · 카드 · 교통카드</b>로 결제해요. 교통카드 하나면 전철·편의점·자판기가 다 돼요.</p>`;
+}
+function openApps(){
+  openSheet("일본 필수 앱", `
+    ${appTilesHtml()}
+    <div class="box">
+      <p class="note"><b>언제 쓰나요?</b></p>
+      <ol class="steps">
+        <li><b>구글지도</b> — 길찾기·전철 환승·가게 영업시간. 일본은 구글지도가 가장 정확해요.</li>
+        <li><b>파파고</b> — 메뉴판·안내문을 카메라로 비추면 바로 한국어로 바뀌어요.</li>
+        <li><b>교통카드</b> — 전철·버스·편의점·자판기를 카드 한 장(또는 휴대폰)으로.</li>
+        <li><b>입국 QR (Visit Japan Web)</b> — 출국 전에 등록하면 입국심사·세관을 QR로 빠르게 통과해요.</li>
+      </ol>
+    </div>
+    <button class="link" data-act="apphelp">앱이 안 열릴 때</button>`);
+}
+function openIC(){
+  openSheet("교통카드 (IC카드) 쓰는 법", `
+    <p class="note">일본 교통카드(Suica·ICOCA·PASMO 등)는 어느 도시에서나 서로 호환돼요. 개찰구에 터치하면 끝!</p>
+    <div class="box"><b>📱 아이폰</b>
+      <ol class="steps">
+        <li>지갑(Wallet) 앱 → <b>＋</b> → 교통카드 → <b>Suica</b> 추가</li>
+        <li>지갑 앱에서 충전 (충전이 안 되는 카드도 있어 출발 전 소액으로 미리 시험해 보세요)</li>
+        <li>개찰구에 휴대폰을 대기만 하면 돼요 (잠금 해제 필요 없음)</li>
+      </ol>
+    </div>
+    <div class="box"><b>🤖 갤럭시 · 그 밖의 휴대폰</b>
+      <ol class="steps">
+        <li>공항·역의 교통카드 발매기에서 <b>실물 IC카드</b> 구매 (한국어 메뉴 있음)</li>
+        <li>충전은 역 발매기·편의점 계산대에서 <b>현금</b>으로</li>
+      </ol>
+    </div>
+    <ol class="steps">
+      <li><b>신용카드 터치 탑승</b> — 후쿠오카 지하철·오사카 일부 노선 등은 컨택리스(트래블카드) 터치로도 탈 수 있어요.</li>
+      <li><b>잔액 부족</b> — 내릴 때 개찰구가 막히면 옆의 정산기(のりこし精算機)에서 충전 후 나가요.</li>
+      <li><b>렌터카 도시</b> — 오키나와·미야코지마·요나고는 전철이 적어 교통카드보다 현금·카드를 더 써요.</li>
+    </ol>`);
+}
+
+function viewHome(c, plan){
+  const ft = flightTimes();
+  const arr = fmt(ft.arr);
+  return `
+  ${heroHtml(c)}
+  ${cityCardsHtml()}
+  <div class="sec-head"><h3>나의 여행</h3><span>${esc(c.name)} · ${nightsLabel(S.days)}</span></div>
+  <section class="pass" aria-label="항공 일정">
+    <div class="pass-main">
+      <div class="pass-top"><span class="tag">BOARDING PASS</span><span>${nightsLabel(S.days)}${S.start ? " · " + esc(dateOfDay(0)) + " 출발" : ""}</span></div>
+      <div class="route">
+        <div class="port"><b>ICN</b><span>인천</span></div>
+        <div class="fly"><i></i><span aria-hidden="true">✈</span><i></i></div>
+        <div class="port r"><b>${c.iata}</b><span class="cn">${esc(c.cn)}</span></div>
+      </div>
+    </div>
+    <div class="perf"></div>
+    <div class="pass-stub">
+      <div class="kv"><span>1일차 현지 도착</span><b>${arr.t}</b></div>
+      <div class="kv"><span>${S.days}일차 귀국 이륙</span><b>${hm(ft.dep)}</b></div>
+      <div class="row" style="flex-direction:column;gap:6px">
+        <button class="btn sm gold" data-act="flight">✏ 시간변경</button>
+        <button class="btn sm jade" data-tab="schedule">일정보기</button>
+      </div>
+    </div>
+  </section>
+
+  ${nowCard(c, plan)}
+
+  <section class="card" aria-label="일본 필수 앱">
+    <div class="apps-head"><h3>일본 필수 앱 바로 열기</h3><button class="link" data-act="apphelp">안 열릴 때</button></div>
+    ${appTilesHtml()}
+  </section>
+
+  <section class="card hotel">
+    <div style="min-width:0">
+      <span class="label">확정 숙소 추천</span>
+      <h4>${esc(c.hotel)}</h4>
+      <p class="cn">${esc(c.hotelCn)}</p>
+    </div>
+    <button class="btn red" data-act="show" data-kind="place" data-text="${esc(c.hotelCn)}" data-label="${esc(c.hotel)}">🚕 택시카드</button>
+  </section>
+
+  <div class="tiles">
+    <button class="tile" data-act="prep"><span class="e">🧳</span>준비물</button>
+    <button class="tile" data-tab="schedule"><span class="e">🗓️</span>일정표</button>
+    <button class="tile" data-tab="route"><span class="e">🗺️</span>순서/주소</button>
+    <button class="tile" data-act="tips"><span class="e">💡</span>문화/팁</button>
+  </div>
+
+  <section class="card banner" data-tab="phrases" role="button" tabindex="0">
+    <span class="e">日本語</span>
+    <div class="t"><b>현지 필수 회화<span class="count">${ESSENTIAL_PHRASES.length}문장</span></b><p>식권 자판기, 면세, 택시, 온천 · 원어민 발음 재생</p></div>
+    <span class="chev">›</span>
+  </section>
+
+  <section class="card">
+    <div class="apps-head"><h3>환율 계산기</h3><span class="label">직접 입력한 환율 기준</span></div>
+    <div class="ex">
+      <div><label for="exC">엔 (JPY ¥)</label><input id="exC" inputmode="decimal" value="1000"></div>
+      <span class="sw">⇄</span>
+      <div><label for="exK">원 (KRW ₩)</label><input id="exK" inputmode="numeric" value="${Math.round(1000 * S.rate).toLocaleString("ko-KR")}"></div>
+    </div>
+    <div class="ex-rate"><label for="exR">1엔 =</label><input id="exR" inputmode="decimal" value="${S.rate}"><span>원 (오늘 환율로 고쳐 쓰세요)</span></div>
+  </section>
+
+  <section class="card note"><span>🚇</span><p><b>${esc(c.name)} 교통:</b> ${esc(c.transit)}</p></section>`;
+}
+
+function viewSchedule(c, plan){
+  const ft = flightTimes();
+  const idx = tripDayIndex();
+  const nm = nowMin();
+  return `
+  <div class="sec-title">
+    <div><h2>${esc(c.name)} ${S.days}일 맞춤 일정표</h2><p>${S.custom ? "내 비행기 시간에 맞춰 자동 계산" : "도시 기본 항공 시간 기준 · 내 시간으로 바꿔 보세요"}</p></div>
+    <button class="btn sm red" data-act="flight">✈ 재설정</button>
+  </div>
+  <div class="sum"><span>🛬 1일차 <span class="mono">${hm(ft.arr)}</span> 도착 → 🛫 ${S.days}일차 <span class="mono">${hm(ft.dep)}</span> 이륙</span><span>${nightsLabel(S.days)}</span></div>
+  ${plan.days.map((d, i) => {
+    const today = idx === i;
+    let nextMarked = false;
+    return `
+    <section class="card day ${today ? "today" : ""}">
+      <div class="day-h"><span class="day-n">DAY ${i + 1}</span><h3>${esc(d.title)}</h3>${today ? `<span class="today-tag">오늘</span>` : S.start ? `<span class="label">${esc(dateOfDay(i))}</span>` : ""}</div>
+      <ol class="tl">
+        ${d.items.map(x => {
+          const f = fmt(x.t);
+          let cls = x.k ? "k-" + x.k : "";
+          if (today) {
+            if (x.t < nm - 20) cls += " past";
+            else if (!nextMarked) { cls += " next"; nextMarked = true; }
+          }
+          return `<li class="${cls}"><span class="tm">${f.t}${f.d > 0 ? `<span class="plus">+${f.d}</span>` : ""}</span><span class="dot"></span><span class="tx">${esc(x.text)}</span></li>`;
+        }).join("")}
+      </ol>
+    </section>`;
+  }).join("")}
+  ${plan.dropped.length ? `
+  <section class="card drop">
+    <h4>비행기 시간 때문에 빠진 일정</h4>
+    <ul>${plan.dropped.map(x => `<li>원래 ${x.day}일차 ${hm(x.t)} · ${esc(x.text)}</li>`).join("")}</ul>
+    <p class="note" style="margin-top:8px">시간이 남는 날에 끼워 넣어 보세요.</p>
+  </section>` : ""}`;
+}
+
+function spotBlock(c, name, cn, tag, desc){
+  return `
+  <div class="spot">
+    <div class="spot-h">
+      <div style="min-width:0">${tag ? `<span class="chip">${esc(tag)}</span>` : ""}<h4>${esc(name)}</h4></div>
+      <button class="btn sm red" data-act="show" data-kind="place" data-text="${esc(cn)}" data-label="${esc(name)}">🚕 택시카드</button>
+    </div>
+    <p class="cn">${esc(cn)}</p>
+    ${desc ? `<p class="d">${esc(desc)}</p>` : ""}
+    <div class="row">
+      <button class="btn sm" data-act="say" data-text="${esc(cn)}">🔊 발음</button>
+      <button class="btn sm" data-act="copy" data-text="${esc(cn)}">복사</button>
+      <a class="btn sm jade" href="${gmapSearch(cn, c.cn)}" target="_blank" rel="noopener">지도에서 보기</a>
+      <a class="btn sm" href="${gmapDir(cn, c.cn)}" target="_blank" rel="noopener" style="color:var(--red)">길찾기</a>
+    </div>
+  </div>`;
+}
+
+function viewRoute(c){
+  return `
+  <div class="sec-title"><div><h2>${esc(c.name)} 동선 순서 & 주소</h2><p>택시카드를 기사님께 보여주거나, "길찾기"로 구글지도를 바로 여세요</p></div></div>
+  <section class="card">
+    <span class="label">추천 방문 순서</span>
+    <ol class="flow" style="margin-top:10px">
+      ${c.routeFlow.map((s, i) => `<li><span class="n">${i + 1}</span><span class="s"><span>${esc(s)}</span><button class="btn sm" data-act="copy" data-text="${esc(s)}">복사</button></span></li>`).join("")}
+    </ol>
+  </section>
+  <section class="card">
+    <span class="label">대표 명소 일본어 주소</span>
+    ${spotBlock(c, "숙소: " + c.hotel, c.hotelCn, "숙소", "")}
+    ${c.spots.map(s => spotBlock(c, s.name, s.cn, s.tag, s.desc)).join("")}
+  </section>
+  ${eatsSection(c, "필수 맛집 주소")}`;
+}
+
+function eatBlock(c, e){
+  return `
+  <div class="spot">
+    <div class="spot-h">
+      <div style="min-width:0"><h4>${esc(e.name)}</h4></div>
+      <button class="btn sm red" data-act="show" data-kind="place" data-text="${esc(e.cn)}" data-label="${esc(e.addr)}" data-sub="${esc(e.name)}">🚕 택시카드</button>
+    </div>
+    <p class="cn">${esc(e.cn)}</p>
+    <p class="d">📍 <span class="cn">${esc(e.addr)}</span></p>
+    <p class="d">🍽 ${esc(e.menu)}</p>
+    ${e.tip ? `<p class="d">💡 ${esc(e.tip)}</p>` : ""}
+    <div class="row">
+      <a class="btn sm jade" href="${gmapSearch(e.cn, c.cn)}" target="_blank" rel="noopener">지도에서 보기</a>
+      <a class="btn sm" href="${gmapDir(e.cn, c.cn)}" target="_blank" rel="noopener" style="color:var(--red)">길찾기</a>
+      <button class="btn sm" data-act="copy" data-text="${esc(e.cn + " " + e.addr)}">주소 복사</button>
+    </div>
+  </div>`;
+}
+function eatsSection(c, title, src){
+  const list = (src || EATS)[c.id] || [];
+  if (!list.length) return "";
+  return `
+  <section class="card">
+    <span class="label">${title}</span>
+    ${list.map(e => eatBlock(c, e)).join("")}
+    <p class="note" style="margin-top:6px">가게는 이전·휴업이 잦아요. 출발 전에 "지도에서 보기"로 영업 여부를 확인하세요.</p>
+  </section>`;
+}
+
+function viewFood(c){
+  return `
+  <div class="sec-title"><div><h2>${esc(c.name)} 필수 맛집</h2><p>택시카드를 보여주거나 "길찾기"로 바로 이동하세요</p></div></div>
+  ${eatsSection(c, "필수 맛집 · 먹자거리 주소")}
+  <div class="sec-title"><div><h2>${esc(c.name)} 카페 추천</h2><p>카페 거리·디저트 명소 위주예요. 지도에서 마음에 드는 가게를 골라 보세요</p></div></div>
+  ${eatsSection(c, "카페 · 찻집", CAFES)}
+  <div class="sec-title"><div><h2>${esc(c.name)} 대표 메뉴</h2><p>"주문카드"를 점원에게 보여주면 바로 통해요</p></div></div>
+  ${c.foods.map(f => `
+  <section class="card food">
+    <h4>${esc(f.name)}</h4>
+    <p class="cn">${esc(f.cn)}</p>
+    <p class="py">${esc(f.pinyin)}</p>
+    <p class="d">${esc(f.desc)}</p>
+    <div class="row">
+      <button class="btn sm red" data-act="show" data-kind="food" data-text="${esc(f.cn)}" data-label="${esc(f.name)}" data-sub="${esc(f.pinyin)}">🍽 주문카드</button>
+      <button class="btn sm" data-act="say" data-text="${esc(f.cn)}">🔊 발음</button>
+      <button class="btn sm" data-act="copy" data-text="${esc(f.cn)}">메뉴 복사</button>
+      <a class="btn sm jade" href="${gmapSearch(f.cn, c.cn)}" target="_blank" rel="noopener">근처 식당 찾기</a>
+    </div>
+  </section>`).join("")}
+  <section class="card note"><span>💡</span><p><b>주문 팁:</b> 라멘·우동집은 입구 <b>식권 자판기</b>에서 먼저 사요. 이자카야는 기본 안주(오토시) 값이 붙을 수 있고, 팁은 주지 않아도 돼요. 메뉴판은 <b>파파고</b> 카메라로 비춰 보세요.</p></section>`;
+}
+
+function pgroup(cat){
+  if (cat.startsWith("결제")) return "결제";
+  if (cat.startsWith("식당")) return "식당";
+  if (cat.startsWith("택시")) return "택시";
+  if (/쇼핑|관광|사진/.test(cat)) return "쇼핑·관광";
+  return "생활";
+}
+function viewPhrases(){
+  const cats = ["전체", "결제", "식당", "택시", "쇼핑·관광", "생활"];
+  const list = ESSENTIAL_PHRASES.map((p, i) => ({ ...p, i })).filter(p => S.pcat === "전체" || pgroup(p.category) === S.pcat);
+  return `
+  <div class="sec-title"><div><h2>현지 실전 생존 회화</h2><p>🔊 원어민 발음 · "크게" 누르면 화면 가득 보여줘요 · <button class="link" data-act="sayhelp" style="padding:0;font-size:inherit">소리가 안 나요?</button></p></div><span class="count">${ESSENTIAL_PHRASES.length}문장</span></div>
+  <div class="filters">${cats.map(k => `<button class="fchip ${S.pcat === k ? "on" : ""}" data-act="pcat" data-text="${k}">${k}</button>`).join("")}</div>
+  ${list.map(p => `
+  <section class="card ph">
+    <div class="ph-top"><span>${p.icon} ${esc(p.category)}</span><span class="mono">#${p.i + 1}</span></div>
+    <p class="kr">${esc(p.kr)}</p>
+    <div class="cnbox">
+      <p class="cn">${esc(p.cn)}</p>
+      <p class="pr">${esc(p.pron)}</p>
+      <p class="py">${esc(p.pinyin)}</p>
+    </div>
+    <div class="row">
+      <button class="btn sm red" data-act="say" data-text="${esc(p.cn)}">🔊 말하기</button>
+      <button class="btn sm" data-act="show" data-kind="phrase" data-text="${esc(p.cn)}" data-label="${esc(p.kr)}" data-sub="${esc(p.pron)}">크게 보기</button>
+      <button class="btn sm" data-act="copy" data-text="${esc(p.cn)}">복사</button>
+    </div>
+    <p class="tip">💡 ${esc(p.tip)}</p>
+  </section>`).join("")}`;
+}
+
+function render(){
+  renderChrome();
+  const c = city();
+  const ft = flightTimes();
+  const plan = buildSchedule(c, S.days, ft.arr, ft.dep);
+  const v = { home:viewHome, schedule:viewSchedule, route:viewRoute, food:viewFood, phrases:viewPhrases }[S.tab] || viewHome;
+  document.body.classList.toggle("is-home", S.tab === "home");
+  $("view").innerHTML = `<div class="view">${S.tab === "home" ? "" : bannerHtml(c)}${v(c, plan)}</div>`;
+  const box = $("cityCards"), on = box && box.querySelector(".ccard.on");
+  if (box && on && !cityGrid) box.scrollLeft = Math.max(0, on.offsetLeft - box.offsetLeft - 16);
+  document.querySelectorAll("#view [data-app]").forEach(a => a.setAttribute("href", appHref(a.dataset.app)));
+}
+
+/* =====================================================================
+   시트 (비행기 설정 · 주소 · 준비물 · 팁 · 앱 안내)
+   ===================================================================== */
+let tmpDays = S.days;
+function openSheet(title, html){
+  $("sheetTitle").textContent = title;
+  $("sheetBody").innerHTML = html;
+  $("sheet").hidden = false;
+  $("sheetBody").scrollTop = 0;
+  $("sheetBody").querySelectorAll("[data-app]").forEach(a => a.setAttribute("href", appHref(a.dataset.app)));
+}
+function closeSheet(){ $("sheet").hidden = true; }
+
+function openFlight(){
+  const c = city(), ft = flightTimes();
+  tmpDays = S.days;
+  openSheet("비행기 시간 맞춤 일정", `
+    <div class="field"><b>여행 기간</b>
+      <div class="seg" id="segDays">${[3,4,5,6,7].map(d => `<button data-act="days" data-text="${d}" class="${d === tmpDays ? "on" : ""}">${nightsLabel(d)}</button>`).join("")}</div>
+    </div>
+    <div class="field"><b>출발 날짜 <small>(선택 · D-day와 "오늘 일정" 표시용)</small></b>
+      <input type="date" id="fStart" value="${esc(S.start)}">
+    </div>
+    <div class="box">
+      <div class="field"><b>🛬 1일차 ${esc(c.name)} 현지 도착 시각</b>
+        <input type="time" id="fArr" value="${hm(ft.arr)}">
+        <small>착륙 후 입국 심사·시내 이동·체크인(약 1시간 50분)을 자동으로 반영해요.</small>
+      </div>
+      <div class="field"><b>한국 출발 시각만 안다면?</b>
+        <div class="inline"><input type="time" id="fKor" value="10:00"><button class="btn sm gold" data-act="kor">도착 시각 계산</button></div>
+        <small>인천→${c.iata} 약 ${Math.floor(c.fly/60)}시간 ${c.fly%60 ? (c.fly%60)+"분" : ""} · 일본은 한국과 시간이 같아요 (대략 값)</small>
+      </div>
+    </div>
+    <div class="box">
+      <div class="field"><b>🛫 마지막 날 귀국편 이륙 시각 (현지)</b>
+        <input type="time" id="fDep" value="${hm(ft.dep)}">
+        <small>이륙 2시간 30분 전 공항 도착, 그 1시간 전 호텔 출발로 마지막 날을 짜요.</small>
+      </div>
+    </div>
+    <button class="btn red" style="padding:13px;font-size:14px" data-act="applyFlight">내 비행기 시간으로 일정 만들기</button>
+    ${S.custom ? `<button class="btn" data-act="resetFlight">도시 기본 시간으로 되돌리기</button>` : ""}
+  `);
+}
+function applyFlight(){
+  const a = toMin($("fArr").value), d = toMin($("fDep").value);
+  if (a === null || d === null) { toast("도착·이륙 시각을 모두 입력해 주세요"); return; }
+  S.arr = a; S.dep = d; S.custom = true; S.days = tmpDays; S.start = $("fStart").value || "";
+  save(); closeSheet(); S.tab = "schedule"; render(); window.scrollTo(0, 0);
+  toast(`${nightsLabel(S.days)} 맞춤 일정을 만들었어요`);
+}
+
+function openAddr(){
+  const c = city();
+  openSheet(`${c.name} 주소 모음`, `
+    <p class="note">🚕 택시카드는 기사님께 보여주는 큰 글씨 화면이에요. "길찾기"를 누르면 구글지도가 바로 열려요.</p>
+    <div>${spotBlock(c, "숙소: " + c.hotel, c.hotelCn, "숙소", "")}${c.spots.map(s => spotBlock(c, s.name, s.cn, s.tag, "")).join("")}</div>
+    ${eatsSection(c, "필수 맛집 주소")}`);
+}
+
+const PREP = [
+  { id:"passport", t:"여권 (유효기간 확인)", s:"사진 페이지를 휴대폰에도 저장해 두세요." },
+  { id:"vjw", t:"Visit Japan Web 등록 (입국심사·세관 QR)", s:"출발 전에 등록하면 공항에서 QR만 보여주고 빠르게 통과해요." },
+  { id:"ic", t:"교통카드 준비 (아이폰 Suica / 현지 실물 카드)", s:"홈 화면 '교통카드' 버튼에 쓰는 법이 있어요." },
+  { id:"card", t:"해외 결제 카드 (트래블카드 등) 엔화 충전", s:"엔화로 미리 충전하면 수수료가 적어요. 터치 결제되는 카드면 더 편해요." },
+  { id:"cash", t:"현금 엔화 조금 (1~3만 엔)", s:"작은 식당·신사·시골 가게는 현금만 받는 곳이 있어요." },
+  { id:"data", t:"로밍 · eSIM · 포켓와이파이 중 하나", s:"구글지도와 번역을 쓰려면 데이터가 꼭 필요해요." },
+  { id:"gmaps", t:"구글지도 설치 + 가고 싶은 곳 저장", s:"일본은 구글지도가 가장 정확해요. 별표로 저장해 두면 찾기 쉬워요." },
+  { id:"papago", t:"파파고 설치 + 일본어 오프라인 번역 받기", s:"메뉴판을 카메라로 비추면 바로 한국어로 바뀌어요." },
+  { id:"plug", t:"돼지코 어댑터 (110V · 11자 모양)", s:"휴대폰 충전기는 대부분 그대로 쓸 수 있고, 콘센트 모양만 맞추면 돼요." },
+  { id:"license", t:"국제운전면허증 + 한국 면허증 (렌터카 여행 시)", s:"오키나와·미야코지마·요나고는 렌터카가 편해요. 경찰서·면허시험장에서 발급." },
+  { id:"coin", t:"동전 지갑 · 작은 손수건", s:"동전을 많이 쓰고, 화장실에 핸드드라이어가 없는 곳이 많아요." },
+  { id:"insurance", t:"여행자 보험", s:"일본 병원비는 비싸요. 출발 전에 가입해 두세요." },
+  { id:"medicine", t:"상비약 (소화제·진통제·밴드)", s:"드럭스토어에서도 살 수 있지만 익숙한 약이 마음 편해요." }
+];
+function prepHtml(){
+  const done = PREP.filter(p => S.checks[p.id]).length;
+  return `
+    <div class="field"><b>${done} / ${PREP.length} 완료</b><div class="bar"><i style="width:${Math.round(done / PREP.length * 100)}%"></i></div></div>
+    <div>${PREP.map(p => `
+      <label class="check ${S.checks[p.id] ? "done" : ""}">
+        <input type="checkbox" id="chk-${p.id}" data-check="${p.id}" ${S.checks[p.id] ? "checked" : ""}>
+        <span><b>${esc(p.t)}</b><small>${esc(p.s)}</small></span>
+      </label>`).join("")}</div>
+    <p class="note">체크한 내용은 이 휴대폰에만 저장돼요.</p>`;
+}
+function openPrep(){ openSheet("여행 준비물 체크리스트", prepHtml()); }
+
+function openTips(){
+  const c = city();
+  openSheet(`${c.name} 문화 & 여행 팁`, `
+    <div class="box"><b>🚃 ${esc(c.name)} 교통</b><p class="note">${esc(c.transit)}</p></div>
+    <ol class="steps">
+      <li><b>결제</b> — 현금·카드·교통카드 세 가지. 카드가 안 되는 가게는 입구에 표시가 있어요. 동전을 많이 쓰니 동전 지갑이 편해요.</li>
+      <li><b>전철</b> — 급행·쾌속은 작은 역을 지나쳐요. 역마다 번호(예: M20)가 있어 지도와 맞춰 보면 쉬워요.</li>
+      <li><b>택시</b> — 뒷문은 자동으로 열고 닫혀요. 손으로 열지 마세요. 택시카드 화면을 보여주면 끝!</li>
+      <li><b>식당</b> — 팁 문화 없음. 라멘집은 식권 자판기, 이자카야는 기본 안주(오토시) 값이 있을 수 있어요.</li>
+      <li><b>쓰레기</b> — 길에 쓰레기통이 거의 없어요. 편의점 쓰레기통을 쓰거나 숙소로 가져가세요.</li>
+      <li><b>에스컬레이터</b> — 도쿄는 왼쪽에 서고, 오사카·교토는 오른쪽에 서요.</li>
+      <li><b>온천</b> — 탕에 들어가기 전 몸을 씻고, 수건은 탕에 넣지 않아요. 문신이 있으면 입장을 막는 곳도 있어요.</li>
+      <li><b>렌터카</b> — 좌측통행·우측 운전석. 고속도로는 ETC카드를 함께 빌리면 편해요.</li>
+    </ol>`);
+}
+
+function storeLinks(key){
+  const a = APPS[key];
+  return `<div class="row">
+    <a class="btn sm" href="${a.play}" target="_blank" rel="noopener">Play 스토어</a>
+    <a class="btn sm" href="${a.ios}" target="_blank" rel="noopener">App Store</a></div>`;
+}
+function openAppHelp(key, reason){
+  const head = reason === "desktop"
+    ? `<p class="note">📱 이 버튼은 <b>휴대폰</b>에서 눌러야 앱이 열려요. 휴대폰 브라우저로 이 페이지를 열어 주세요.</p>`
+    : reason === "fail"
+    ? `<p class="note">앱이 열리지 않았다면 아래를 확인해 주세요.</p>`
+    : `<p class="note">버튼을 누르면 휴대폰에 설치된 앱이 바로 열려요.</p>`;
+  const list = key ? [key] : ["papago"];
+  openSheet(reason === "fail" ? `${APPS[key].short} 앱이 안 열리나요?` : "일본 필수 앱 안내", `
+    ${head}
+    <ol class="steps">
+      <li><b>앱 설치 확인</b> — 설치되어 있지 않으면 스토어에서 받아 주세요.</li>
+      <li><b>미리보기 화면에서는 막혀요</b> — 채팅 앱·AI 미리보기 안에서 열었다면, 크롬·사파리·삼성인터넷에서 직접 열거나 홈 화면에 추가해 쓰세요.</li>
+      <li><b>구글지도·입국 QR</b> — 이 두 버튼은 링크로 열려요. 앱이 설치돼 있으면 앱으로, 없으면 웹으로 열려요.</li>
+    </ol>
+    ${list.map(k => `<div class="box"><b>${esc(APPS[k].name)}</b><small class="note">${esc(APPS[k].what)}</small>${storeLinks(k)}</div>`).join("")}
+    <div class="row"><a class="btn jade" href="${GMAPS}" target="_blank" rel="noopener">구글지도 열기</a><a class="btn" href="${VJW}" target="_blank" rel="noopener">Visit Japan Web</a></div>`);
+}
+
+/* =====================================================================
+   큰 화면 카드 (택시카드 · 주문카드 · 회화)
+   ===================================================================== */
+function openShow(kind, text, label, sub){
+  const c = city();
+  let lead = "", say = text, acts = "";
+  if (kind === "place") {
+    lead = "ここまでお願いします";
+    say = text + "まで、お願いします";
+    acts = `<a class="btn jade full" href="${gmapDir(text, c.cn)}" target="_blank" rel="noopener">🗺 구글지도 길찾기</a>`;
+  } else if (kind === "food") {
+    lead = "これをください";
+    say = text + "を、ください";
+    acts = `<a class="btn jade full" href="${gmapSearch(text, c.cn)}" target="_blank" rel="noopener">🗺 근처 가게 찾기</a>`;
+  }
+  $("show").innerHTML = `
+    <div class="show-top"><span>${kind === "place" ? "기사님께 보여주세요" : kind === "food" ? "점원에게 보여주세요" : "상대방에게 보여주세요"}</span><button class="x" data-act="closeShow" aria-label="닫기">✕</button></div>
+    <div class="show-mid">
+      ${lead ? `<p class="show-lead">${lead}</p>` : ""}
+      <p class="show-cn">${esc(text)}</p>
+      <p class="show-sub">${esc(label)}${sub ? `<br>${esc(sub)}` : ""}</p>
+    </div>
+    <div class="show-act">
+      <button class="btn red" data-act="say" data-text="${esc(say)}">🔊 읽어주기</button>
+      <button class="btn" data-act="copy" data-text="${esc(text)}">복사</button>
+      ${acts}
+    </div>`;
+  $("show").hidden = false;
+}
+
+/* =====================================================================
+   음성 · 복사 · 토스트
+   ===================================================================== */
+function gtUrl(text){ return `https://translate.google.com/?sl=ja&tl=ko&text=${encodeURIComponent(text)}&op=translate`; }
+function openSayHelp(text, reason){
+  $("show").hidden = true;
+  openSheet("발음 듣기", `
+    <p class="note">${reason === "none"
+      ? "지금 열린 화면(카카오톡 등 앱 안 브라우저)에서는 음성 기능을 쓸 수 없어요."
+      : "일본어 음성이 나오지 않았어요. 휴대폰에 일본어 음성이 설치되지 않았을 수 있어요."}</p>
+    <div class="box">
+      <p class="cn" style="font-size:20px;font-weight:900">${esc(text)}</p>
+      <a class="btn red" href="${gtUrl(text)}" target="_blank" rel="noopener">구글 번역에서 듣기 (🔊 버튼 누르기)</a>
+    </div>
+    <ol class="steps">
+      <li><b>크롬·삼성인터넷에서 열기</b> — 카카오톡 안이 아니라 브라우저나 홈 화면 아이콘으로 열면 대부분 바로 돼요.</li>
+      <li><b>일본어 음성 설치 (갤럭시)</b> — 설정 검색창에 "TTS" 입력 → 텍스트 음성 변환 → 기본 엔진 옆 ⚙ → 음성 데이터 설치 → <b>일본어</b> 받기</li>
+      <li><b>아이폰</b> — 설정 → 손쉬운 사용 → 읽기 및 말하기 → 음성 → <b>일본어</b> 음성 받기</li>
+      <li><b>무음 모드 확인</b> — 휴대폰 소리(미디어 볼륨)가 켜져 있는지 확인해 주세요.</li>
+    </ol>`);
+}
+function say(text){
+  if (!("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") { openSayHelp(text, "none"); return; }
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "ja-JP"; u.rate = 0.9;
+  const voices = speechSynthesis.getVoices();
+  const v = voices.find(v => /ja[-_]JP/i.test(v.lang)) || voices.find(v => /^ja/i.test(v.lang));
+  if (v) u.voice = v;
+  /* 실제 오류일 때만 안내 (연속으로 누를 때 생기는 '중단'은 무시) */
+  u.onerror = e => { if (!/interrupted|canceled/.test(e && e.error || "")) toast("🔇 소리가 안 나면 회화 탭의 '소리가 안 나요?'를 눌러 주세요"); };
+  const go = () => { speechSynthesis.resume(); speechSynthesis.speak(u); };
+  if (speechSynthesis.speaking || speechSynthesis.pending) { speechSynthesis.cancel(); setTimeout(go, 80); }
+  else go();
+  toast("🔊 " + text);
+}
+if ("speechSynthesis" in window) speechSynthesis.getVoices();
+
+function copy(text, quietMsg){
+  const done = () => toast(quietMsg || `복사했어요: ${text}`);
+  const fallback = () => {
+    const t = document.createElement("textarea");
+    t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+    document.body.appendChild(t); t.select();
+    try { document.execCommand("copy"); done(); } catch(e) { toast("복사가 막혀 있어요. 글자를 길게 눌러 복사해 주세요"); }
+    t.remove();
+  };
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+    else fallback();
+  } catch(e) { fallback(); }
+}
+let toastTimer;
+function toast(msg){
+  const t = $("toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("on"), 2200);
+}
+
+/* =====================================================================
+   앱 호출 처리
+   ===================================================================== */
+let appTimer;
+function handleApp(e, a){
+  const key = a.dataset.app;
+  if (a.dataset.text) copy(a.dataset.text, `목적지 복사됨 · ${APPS[key].short}에 붙여넣으세요`);
+  if (!IS_ANDROID && !IS_IOS) { e.preventDefault(); openAppHelp(key, "desktop"); return; }
+  a.setAttribute("href", appHref(key));
+  clearTimeout(appTimer);
+  appTimer = setTimeout(() => { if (!document.hidden) openAppHelp(key, "fail"); }, 2500);
+}
+document.addEventListener("visibilitychange", () => { if (document.hidden) clearTimeout(appTimer); });
+window.addEventListener("pagehide", () => clearTimeout(appTimer));
+window.addEventListener("blur", () => clearTimeout(appTimer));
+
+/* =====================================================================
+   이벤트
+   ===================================================================== */
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-app]");
+  if (a) { handleApp(e, a); return; }
+  const b = e.target.closest("[data-act],[data-tab],[data-city]");
+  if (!b) return;
+  if (b.dataset.tab) { closeSheet(); $("show").hidden = true; S.tab = b.dataset.tab; render(); window.scrollTo(0, 0); return; }
+  if (b.dataset.city) { S.city = b.dataset.city; save(); render(); window.scrollTo({ top:0, behavior:"smooth" }); return; }
+  const t = b.dataset.text || "";
+  switch (b.dataset.act) {
+    case "copy": copy(t); break;
+    case "say": say(t); break;
+    case "flight": openFlight(); break;
+    case "addr": openAddr(); break;
+    case "apps": openApps(); break;
+    case "sayhelp": openSayHelp("こんにちは", "fail"); break;
+    case "ic": openIC(); break;
+    case "prep": openPrep(); break;
+    case "tips": openTips(); break;
+    case "apphelp": openAppHelp(null, "info"); break;
+    case "close": closeSheet(); break;
+    case "closeShow": $("show").hidden = true; break;
+    case "show": openShow(b.dataset.kind, t, b.dataset.label || "", b.dataset.sub || ""); break;
+    case "applyFlight": applyFlight(); break;
+    case "resetFlight": S.custom = false; save(); closeSheet(); render(); toast("도시 기본 시간으로 되돌렸어요"); break;
+    case "days":
+      tmpDays = +t;
+      document.querySelectorAll("#segDays button").forEach(x => x.classList.toggle("on", +x.dataset.text === tmpDays));
+      break;
+    case "kor": {
+      const k = toMin($("fKor").value);
+      if (k === null) { toast("한국 출발 시각을 입력해 주세요"); break; }
+      $("fArr").value = hm(k + city().fly);
+      toast(`현지 도착 약 ${hm(k + city().fly)}로 넣었어요`);
+      break;
+    }
+    case "pcat": S.pcat = t; save(); render(); break;
+    case "ccPrev": case "ccNext": {
+      const box = $("cityCards");
+      if (box) box.scrollBy({ left:(b.dataset.act === "ccNext" ? 1 : -1) * box.clientWidth * 0.8, behavior:"smooth" });
+      break;
+    }
+    case "ccAll": {
+      cityGrid = !cityGrid;
+      const y = window.scrollY; render(); window.scrollTo(0, y);
+      break;
+    }
+  }
+});
+document.addEventListener("change", e => {
+  const id = e.target.dataset && e.target.dataset.check;
+  if (id) {
+    S.checks[id] = e.target.checked; save();
+    const y = $("sheetBody").scrollTop; $("sheetBody").innerHTML = prepHtml(); $("sheetBody").scrollTop = y;
+    if (S.tab === "home") render();
+  }
+});
+document.addEventListener("input", e => {
+  const id = e.target.id;
+  if (id !== "exC" && id !== "exK" && id !== "exR") return;
+  const num = v => parseFloat(String(v).replace(/,/g, "")) || 0;
+  if (id === "exR") { S.rate = num(e.target.value) || S.rate; save(); }
+  if (id === "exC" || id === "exR") $("exK").value = Math.round(num($("exC").value) * S.rate).toLocaleString("ko-KR");
+  else $("exC").value = (Math.round(num($("exK").value) / S.rate * 10) / 10).toString();
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") { closeSheet(); $("show").hidden = true; }
+  if (e.target.id === "cityCards" && (e.key === "ArrowRight" || e.key === "ArrowLeft")) {
+    e.preventDefault(); e.target.scrollBy({ left:(e.key === "ArrowRight" ? 1 : -1) * 128, behavior:"smooth" });
+  }
+  if ((e.key === "Enter" || e.key === " ") && e.target.matches(".banner[data-tab]")) { e.preventDefault(); e.target.click(); }
+});
+
+render();
+setInterval(() => { if (S.tab === "home" || S.tab === "schedule") { if ($("sheet").hidden && $("show").hidden && !document.activeElement.matches("input")) render(); } }, 60000);
+</script>
+
+</body>
+</html>
