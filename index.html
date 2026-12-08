@@ -971,6 +971,8 @@ const S = Object.assign(
 if (S.manual == null && S.rate > 0 && Math.abs(S.rate - DEFAULT_RATE) > 0.005) S.manual = S.rate;
 delete S.rate;
 S.tab = "home";
+/* 가족 여행 플래너 등 다른 앱에서 ?city=도시 로 들어오면 그 도시를 바로 보여 줍니다 */
+try { const qc = new URLSearchParams(location.search).get("city"); if (qc && CITIES_DATA.some(x => x.id === qc)) S.city = qc; } catch(e) {}
 function save(){
   store.set("jpTripGuide", { city:S.city, days:S.days, custom:S.custom, arr:S.arr, dep:S.dep, start:S.start, manual:S.manual, checks:S.checks, pcat:S.pcat });
 }
